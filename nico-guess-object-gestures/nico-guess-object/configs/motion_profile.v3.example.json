@@ -1,0 +1,12 @@
+{
+  "approved": false,
+  "motor_config": "nico_lab_motor_config.json",
+  "limits": {},
+  "head_envelope": [],
+  "gestures": {},
+  "stop_pose": {},
+  "speed": 0.02,
+  "max_speed": 0.04,
+  "allow_gaze": false,
+  "note": "Lab commissioning template only. Fill actual joints, calibrated coupled head limits, motor config and approved keyframe sequences. Gesture names: greet, ready, success, encourage, idle. Each gesture is a list of {at: seconds, angles: {joint: degrees}}. This file intentionally cannot start physical motors. Software stop requests holding measured angles; use the robot's physical e-stop for emergencies."
+}

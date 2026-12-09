@@ -1,0 +1,29 @@
+{
+  "clip": {
+    "clip_image_model_vitb32.onnx": "4962914240f80dbac5b9d33dc3fa321cdcaa4820193d65c51e8edc3cd28109d2",
+    "clip_text_model_vitb32.onnx": "c7ef57e5bfd920bd65e288cac200168c5fe4deb5c39bcf4323c8f16ace8d3359"
+  },
+  "speech/piper": {
+    "MODEL_CARD": "adabb92f43f3a02b2312e328731cd2d0161126c028988fa77cd4939cf91253d1",
+    "sk_SK-lili-medium.onnx": "5e157712483b66d99289e663ca5728bceb4b4e48d84d837c58796b2f9690de16",
+    "sk_SK-lili-medium.onnx.json": "2287d57aa421572639d49da68aaa645534e4dc9ae052b0b62f3b6098440c73c7"
+  },
+  "robot/whisper-small": {
+    "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+    "model.bin": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "README.md": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8",
+    "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+    "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+  },
+  "grounding-dino-tiny": {
+    "added_tokens.json": "909e96cb32d92ce728a01bc99850cbba26196d74115c17ebeb019275412588f2",
+    "config.json": "eec82c5ab66e16df12a9a212e68ac011779927c2536cf9078658e35d85f0c67a",
+    "model.safetensors": "1a2412ef99bd74bcd3c2a246fa1e48581f8889a1300c9051974741314fc042f3",
+    "preprocessor_config.json": "8454179ba95e2ad22947835aad7b45862a601fc0055ab88bf1ee70892d3aea60",
+    "README.md": "cf46f74c7b6850f1d5cbe406028324d8798148726016d46a69a365b4a2d3e89f",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer_config.json": "d40ab645b68211910b9170d22433d43186a6ec8ee6fd10ba170524b25bf4fb56",
+    "tokenizer.json": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  }
+}

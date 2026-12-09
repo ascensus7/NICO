@@ -1,0 +1,375 @@
+[
+  {
+    "case": "commons:apple",
+    "expected": "apple",
+    "passed": true,
+    "source": {
+      "class_id": "apple",
+      "file": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\work\\object-photos\\apple.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Golden_Delicious_apples.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Golden_Delicious_apples.jpg/960px-Golden_Delicious_apples.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:Golden Delicious apples.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "detections": [
+      {
+        "id": "101:0",
+        "class_id": "apple",
+        "score": 0.6878339052200317,
+        "box": [
+          498,
+          198,
+          864,
+          578
+        ]
+      }
+    ]
+  },
+  {
+    "case": "commons:wallet",
+    "expected": "wallet",
+    "passed": true,
+    "source": {
+      "class_id": "wallet",
+      "file": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\work\\object-photos\\wallet.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aarong_leather_wallet.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Aarong_leather_wallet.jpg/960px-Aarong_leather_wallet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:Aarong leather wallet.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "detections": [
+      {
+        "id": "102:0",
+        "class_id": "wallet",
+        "score": 0.6366219520568848,
+        "box": [
+          79,
+          169,
+          890,
+          1174
+        ]
+      }
+    ]
+  },
+  {
+    "case": "commons:glasses",
+    "expected": "glasses",
+    "passed": true,
+    "source": {
+      "class_id": "glasses",
+      "file": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\work\\object-photos\\glasses.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Woman_in_Eyeglasses_(8).jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Woman_in_Eyeglasses_%288%29.jpg/960px-Woman_in_Eyeglasses_%288%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:Woman in Eyeglasses (8).jpg",
+      "license": "CC0"
+    },
+    "detections": [
+      {
+        "id": "103:0",
+        "class_id": "glasses",
+        "score": 0.8265973329544067,
+        "box": [
+          383,
+          307,
+          577,
+          384
+        ]
+      }
+    ]
+  },
+  {
+    "case": "commons:pen",
+    "expected": "pen",
+    "passed": true,
+    "source": {
+      "class_id": "pen",
+      "file": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\work\\object-photos\\pen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ballpoint_Pen_DS.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Ballpoint_Pen_DS.jpg/960px-Ballpoint_Pen_DS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:Ballpoint Pen DS.jpg",
+      "license": "CC BY-SA 3.0"
+    },
+    "detections": [
+      {
+        "id": "104:1",
+        "class_id": "pen",
+        "score": 0.516382098197937,
+        "box": [
+          58,
+          189,
+          895,
+          449
+        ]
+      }
+    ]
+  },
+  {
+    "case": "commons:keyboard",
+    "expected": "keyboard",
+    "passed": true,
+    "source": {
+      "class_id": "keyboard",
+      "file": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\work\\object-photos\\keyboard.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Backlit_keyboard.jpg/960px-Backlit_keyboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "File:Backlit keyboard.jpg",
+      "license": "CC BY-SA 4.0"
+    },
+    "detections": [
+      {
+        "id": "105:0",
+        "class_id": "keyboard",
+        "score": 0.6236913204193115,
+        "box": [
+          1,
+          1,
+          959,
+          418
+        ]
+      }
+    ]
+  },
+  {
+    "case": "crop:000000000387",
+    "expected": "phone",
+    "passed": true,
+    "source": {
+      "image": "000000000387",
+      "crop": [
+        280,
+        88,
+        595,
+        229
+      ],
+      "scope": "annotated object crop with context"
+    },
+    "detections": [
+      {
+        "id": "106:1",
+        "class_id": "remote",
+        "score": 0.39094096422195435,
+        "box": [
+          54,
+          19,
+          100,
+          117
+        ]
+      },
+      {
+        "id": "106:0",
+        "class_id": "phone",
+        "score": 0.4104700982570648,
+        "box": [
+          55,
+          20,
+          264,
+          122
+        ]
+      }
+    ]
+  },
+  {
+    "case": "crop:000000000368",
+    "expected": "ball",
+    "passed": true,
+    "source": {
+      "image": "000000000368",
+      "crop": [
+        195,
+        225,
+        266,
+        300
+      ],
+      "scope": "annotated object crop with context"
+    },
+    "detections": [
+      {
+        "id": "107:0",
+        "class_id": "ball",
+        "score": 0.4104700982570648,
+        "box": [
+          12,
+          13,
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "case": "crop:000000000165",
+    "expected": "scissors",
+    "passed": false,
+    "source": {
+      "image": "000000000165",
+      "crop": [
+        0,
+        54,
+        443,
+        483
+      ],
+      "scope": "annotated object crop with context"
+    },
+    "detections": []
+  },
+  {
+    "case": "crop:000000000643",
+    "expected": "mouse",
+    "passed": false,
+    "source": {
+      "image": "000000000643",
+      "crop": [
+        89,
+        352,
+        143,
+        375
+      ],
+      "scope": "annotated object crop with context"
+    },
+    "detections": []
+  },
+  {
+    "case": "crop:000000000009",
+    "expected": "orange",
+    "passed": false,
+    "source": {
+      "image": "000000000009",
+      "crop": [
+        340,
+        0,
+        482,
+        91
+      ],
+      "scope": "annotated object crop with context"
+    },
+    "detections": []
+  },
+  {
+    "case": "manual:000000000092.jpg",
+    "expected": "plate",
+    "passed": true,
+    "source": {
+      "scope": "Plate presence visually inspected; no COCO plate annotation"
+    },
+    "detections": [
+      {
+        "id": "111:0",
+        "class_id": "fork",
+        "score": 0.8154629468917847,
+        "box": [
+          417,
+          123,
+          585,
+          426
+        ]
+      },
+      {
+        "id": "111:1",
+        "class_id": "plate",
+        "score": 0.7253699898719788,
+        "box": [
+          3,
+          54,
+          640,
+          426
+        ]
+      }
+    ]
+  },
+  {
+    "case": "THRISS:ball.jpg",
+    "expected": "ball",
+    "passed": true,
+    "source": {
+      "scope": "THRISS real photo"
+    },
+    "detections": [
+      {
+        "id": "112:0",
+        "class_id": "glasses",
+        "score": 0.7316775321960449,
+        "box": [
+          188,
+          345,
+          256,
+          375
+        ]
+      },
+      {
+        "id": "112:1",
+        "class_id": "ball",
+        "score": 0.47412508726119995,
+        "box": [
+          180,
+          129,
+          412,
+          362
+        ]
+      }
+    ]
+  },
+  {
+    "case": "THRISS:two-photo-composite",
+    "expected": "ball",
+    "passed": true,
+    "source": {
+      "scope": "Explicit diagnostic composition of two real-photo copies",
+      "expected_count": 2
+    },
+    "detections": [
+      {
+        "id": "113:3",
+        "class_id": "glasses",
+        "score": 0.543074369430542,
+        "box": [
+          829,
+          346,
+          898,
+          375
+        ]
+      },
+      {
+        "id": "113:2",
+        "class_id": "glasses",
+        "score": 0.5465209484100342,
+        "box": [
+          188,
+          344,
+          258,
+          374
+        ]
+      },
+      {
+        "id": "113:1",
+        "class_id": "ball",
+        "score": 0.5682927370071411,
+        "box": [
+          180,
+          129,
+          413,
+          361
+        ]
+      },
+      {
+        "id": "113:0",
+        "class_id": "ball",
+        "score": 0.5704822540283203,
+        "box": [
+          821,
+          129,
+          1053,
+          361
+        ]
+      }
+    ]
+  },
+  {
+    "case": "blank",
+    "expected": null,
+    "passed": true,
+    "source": {
+      "scope": "empty synthetic control, not an object photo"
+    },
+    "detections": []
+  }
+]

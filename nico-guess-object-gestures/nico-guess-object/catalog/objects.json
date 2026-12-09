@@ -1,0 +1,1529 @@
+{
+  "review_status": "Authored category facts; human review and lab validation pending.",
+  "objects": [
+    {
+      "id": "mug",
+      "visual_name": "cup",
+      "names": {
+        "sk": "hrnček",
+        "en": "mug"
+      },
+      "answers": {
+        "sk": [
+          "hrnček",
+          "šálka"
+        ],
+        "en": [
+          "mug",
+          "cup"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Na stole často sprevádzam krátku prestávku počas dňa. Obsah si ku mne ľudia prinesú zvonka. Bývam otvorený hore a mávam bočné uško.",
+          "Obsah si ku mne ľudia prinesú zvonka. Bývam otvorený hore a mávam bočné uško. Dá sa zo mňa piť čaj alebo káva.",
+          "Bývam otvorený hore a mávam bočné uško. Dá sa zo mňa piť čaj alebo káva. Pri použití ma zdvihneš smerom k svojim ústam.",
+          "Dá sa zo mňa piť čaj alebo káva. Pri použití ma zdvihneš smerom k svojim ústam. Môj obsah môže zmeniť teplotu rúk okolo mňa."
+        ],
+        "en": [
+          "I often accompany a short break during the day. People bring my contents to me from elsewhere. I am open at the top and often have a handle.",
+          "People bring my contents to me from elsewhere. I am open at the top and often have a handle. You can drink tea or coffee from me.",
+          "I am open at the top and often have a handle. You can drink tea or coffee from me. You lift me towards your mouth when using me.",
+          "You can drink tea or coffee from me. You lift me towards your mouth when using me. My contents can change the temperature of nearby hands."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Dá sa zo mňa piť čaj alebo káva. Pri použití ma zdvihneš smerom k svojim ústam. Bývam otvorený hore a mávam bočné uško.",
+            "Pri použití ma zdvihneš smerom k svojim ústam. Bývam otvorený hore a mávam bočné uško. Obsah si ku mne ľudia prinesú zvonka.",
+            "Bývam otvorený hore a mávam bočné uško. Dá sa zo mňa piť čaj alebo káva. Na stole často sprevádzam krátku prestávku počas dňa.",
+            "Obsah si ku mne ľudia prinesú zvonka. Dá sa zo mňa piť čaj alebo káva. Pri použití ma zdvihneš smerom k svojim ústam."
+          ],
+          "en": [
+            "You can drink tea or coffee from me. You lift me towards your mouth when using me. I am open at the top and often have a handle.",
+            "You lift me towards your mouth when using me. I am open at the top and often have a handle. People bring my contents to me from elsewhere.",
+            "I am open at the top and often have a handle. You can drink tea or coffee from me. I often accompany a short break during the day.",
+            "People bring my contents to me from elsewhere. You can drink tea or coffee from me. You lift me towards your mouth when using me."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Môj obsah môže zmeniť teplotu rúk okolo mňa. Na stole často sprevádzam krátku prestávku počas dňa. Obsah si ku mne ľudia prinesú zvonka.",
+            "Na stole často sprevádzam krátku prestávku počas dňa. Obsah si ku mne ľudia prinesú zvonka. Bývam otvorený hore a mávam bočné uško.",
+            "Obsah si ku mne ľudia prinesú zvonka. Bývam otvorený hore a mávam bočné uško. Dá sa zo mňa piť čaj alebo káva.",
+            "Dá sa zo mňa piť čaj alebo káva. Pri použití ma zdvihneš smerom k svojim ústam. Bývam otvorený hore a mávam bočné uško."
+          ],
+          "en": [
+            "My contents can change the temperature of nearby hands. I often accompany a short break during the day. People bring my contents to me from elsewhere.",
+            "I often accompany a short break during the day. People bring my contents to me from elsewhere. I am open at the top and often have a handle.",
+            "People bring my contents to me from elsewhere. I am open at the top and often have a handle. You can drink tea or coffee from me.",
+            "You can drink tea or coffee from me. You lift me towards your mouth when using me. I am open at the top and often have a handle."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 41
+    },
+    {
+      "id": "bottle",
+      "visual_name": "bottle",
+      "names": {
+        "sk": "fľaša",
+        "en": "bottle"
+      },
+      "answers": {
+        "sk": [
+          "fľaša",
+          "fľaška"
+        ],
+        "en": [
+          "bottle"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Na výlet sa hodím, keď potrebujete niečo preniesť. Môj obsah by sa bez stien ľahko rozlial. Moje telo býva širšie než moje úzke hrdlo.",
+          "Môj obsah by sa bez stien ľahko rozlial. Moje telo býva širšie než moje úzke hrdlo. Často vo mne nosíte vodu alebo iný nápoj.",
+          "Moje telo býva širšie než moje úzke hrdlo. Často vo mne nosíte vodu alebo iný nápoj. Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka.",
+          "Často vo mne nosíte vodu alebo iný nápoj. Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka. Keď som prázdna, môžem stále zaberať rovnaké miesto."
+        ],
+        "en": [
+          "I am useful when you take supplies on a trip. Without my walls my contents would easily spill. My body is often wider than my narrow neck.",
+          "Without my walls my contents would easily spill. My body is often wider than my narrow neck. You often carry water or another drink in me.",
+          "My body is often wider than my narrow neck. You often carry water or another drink in me. My opening can usually be closed with a cap.",
+          "You often carry water or another drink in me. My opening can usually be closed with a cap. Even when empty I may occupy the same space."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Často vo mne nosíte vodu alebo iný nápoj. Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka. Moje telo býva širšie než moje úzke hrdlo.",
+            "Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka. Moje telo býva širšie než moje úzke hrdlo. Môj obsah by sa bez stien ľahko rozlial.",
+            "Moje telo býva širšie než moje úzke hrdlo. Často vo mne nosíte vodu alebo iný nápoj. Na výlet sa hodím, keď potrebujete niečo preniesť.",
+            "Môj obsah by sa bez stien ľahko rozlial. Často vo mne nosíte vodu alebo iný nápoj. Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka."
+          ],
+          "en": [
+            "You often carry water or another drink in me. My opening can usually be closed with a cap. My body is often wider than my narrow neck.",
+            "My opening can usually be closed with a cap. My body is often wider than my narrow neck. Without my walls my contents would easily spill.",
+            "My body is often wider than my narrow neck. You often carry water or another drink in me. I am useful when you take supplies on a trip.",
+            "Without my walls my contents would easily spill. You often carry water or another drink in me. My opening can usually be closed with a cap."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Keď som prázdna, môžem stále zaberať rovnaké miesto. Na výlet sa hodím, keď potrebujete niečo preniesť. Môj obsah by sa bez stien ľahko rozlial.",
+            "Na výlet sa hodím, keď potrebujete niečo preniesť. Môj obsah by sa bez stien ľahko rozlial. Moje telo býva širšie než moje úzke hrdlo.",
+            "Môj obsah by sa bez stien ľahko rozlial. Moje telo býva širšie než moje úzke hrdlo. Často vo mne nosíte vodu alebo iný nápoj.",
+            "Často vo mne nosíte vodu alebo iný nápoj. Otvor sa zvyčajne dá uzavrieť pomocou vrchnáka. Moje telo býva širšie než moje úzke hrdlo."
+          ],
+          "en": [
+            "Even when empty I may occupy the same space. I am useful when you take supplies on a trip. Without my walls my contents would easily spill.",
+            "I am useful when you take supplies on a trip. Without my walls my contents would easily spill. My body is often wider than my narrow neck.",
+            "Without my walls my contents would easily spill. My body is often wider than my narrow neck. You often carry water or another drink in me.",
+            "You often carry water or another drink in me. My opening can usually be closed with a cap. My body is often wider than my narrow neck."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 39
+    },
+    {
+      "id": "spoon",
+      "visual_name": "spoon",
+      "names": {
+        "sk": "lyžica",
+        "en": "spoon"
+      },
+      "answers": {
+        "sk": [
+          "lyžica",
+          "lyžička"
+        ],
+        "en": [
+          "spoon",
+          "teaspoon",
+          "tablespoon"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Často ma používate v čase spoločného jedla. Malé množstvo niečoho prenášam medzi dvoma miestami. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu.",
+          "Malé množstvo niečoho prenášam medzi dvoma miestami. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu. Pomáham vám jesť polievku alebo miešať nápoj.",
+          "Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu. Pomáham vám jesť polievku alebo miešať nápoj. Na rozdiel od niektorých príborov nemám žiadne zuby.",
+          "Pomáham vám jesť polievku alebo miešať nápoj. Na rozdiel od niektorých príborov nemám žiadne zuby. Tekutina vo mne zostane, iba keď ma správne nakloníte."
+        ],
+        "en": [
+          "People often use me when sharing a meal. I move a small amount between two places. I have a long handle and a shallow hollow.",
+          "I move a small amount between two places. I have a long handle and a shallow hollow. I help you eat soup or stir a drink.",
+          "I have a long handle and a shallow hollow. I help you eat soup or stir a drink. Unlike some other cutlery I have no teeth.",
+          "I help you eat soup or stir a drink. Unlike some other cutlery I have no teeth. Liquid stays with me only when I am tilted correctly."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Pomáham vám jesť polievku alebo miešať nápoj. Na rozdiel od niektorých príborov nemám žiadne zuby. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu.",
+            "Na rozdiel od niektorých príborov nemám žiadne zuby. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu. Malé množstvo niečoho prenášam medzi dvoma miestami.",
+            "Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu. Pomáham vám jesť polievku alebo miešať nápoj. Často ma používate v čase spoločného jedla.",
+            "Malé množstvo niečoho prenášam medzi dvoma miestami. Pomáham vám jesť polievku alebo miešať nápoj. Na rozdiel od niektorých príborov nemám žiadne zuby."
+          ],
+          "en": [
+            "I help you eat soup or stir a drink. Unlike some other cutlery I have no teeth. I have a long handle and a shallow hollow.",
+            "Unlike some other cutlery I have no teeth. I have a long handle and a shallow hollow. I move a small amount between two places.",
+            "I have a long handle and a shallow hollow. I help you eat soup or stir a drink. People often use me when sharing a meal.",
+            "I move a small amount between two places. I help you eat soup or stir a drink. Unlike some other cutlery I have no teeth."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Tekutina vo mne zostane, iba keď ma správne nakloníte. Často ma používate v čase spoločného jedla. Malé množstvo niečoho prenášam medzi dvoma miestami.",
+            "Často ma používate v čase spoločného jedla. Malé množstvo niečoho prenášam medzi dvoma miestami. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu.",
+            "Malé množstvo niečoho prenášam medzi dvoma miestami. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu. Pomáham vám jesť polievku alebo miešať nápoj.",
+            "Pomáham vám jesť polievku alebo miešať nápoj. Na rozdiel od niektorých príborov nemám žiadne zuby. Mám dlhšiu rúčku a zaoblenú plytkú priehlbinu."
+          ],
+          "en": [
+            "Liquid stays with me only when I am tilted correctly. People often use me when sharing a meal. I move a small amount between two places.",
+            "People often use me when sharing a meal. I move a small amount between two places. I have a long handle and a shallow hollow.",
+            "I move a small amount between two places. I have a long handle and a shallow hollow. I help you eat soup or stir a drink.",
+            "I help you eat soup or stir a drink. Unlike some other cutlery I have no teeth. I have a long handle and a shallow hollow."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 44
+    },
+    {
+      "id": "book",
+      "visual_name": "book",
+      "names": {
+        "sk": "kniha",
+        "en": "book"
+      },
+      "answers": {
+        "sk": [
+          "kniha",
+          "knižka"
+        ],
+        "en": [
+          "book"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Môžem vám sprístupniť informácie bez elektrickej energie. Po otvorení sa postupne presúvate medzi mojimi časťami. Mám obálku a veľa strán spojených pri okraji.",
+          "Po otvorení sa postupne presúvate medzi mojimi časťami. Mám obálku a veľa strán spojených pri okraji. Pri čítaní obraciate moje papierové strany jednu po druhej.",
+          "Mám obálku a veľa strán spojených pri okraji. Pri čítaní obraciate moje papierové strany jednu po druhej. Vnútri môžete nájsť napísaný príbeh alebo odborný výklad.",
+          "Pri čítaní obraciate moje papierové strany jednu po druhej. Vnútri môžete nájsť napísaný príbeh alebo odborný výklad. Dokážem vás preniesť na miesto bez fyzického cestovania."
+        ],
+        "en": [
+          "I can make information available without electrical power. After opening me you move through my sections. I have covers and many pages joined along an edge.",
+          "After opening me you move through my sections. I have covers and many pages joined along an edge. While reading you turn my paper pages one by one.",
+          "I have covers and many pages joined along an edge. While reading you turn my paper pages one by one. Inside you may find a written story or an explanation.",
+          "While reading you turn my paper pages one by one. Inside you may find a written story or an explanation. I can take you somewhere without physically moving you."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Pri čítaní obraciate moje papierové strany jednu po druhej. Vnútri môžete nájsť napísaný príbeh alebo odborný výklad. Mám obálku a veľa strán spojených pri okraji.",
+            "Vnútri môžete nájsť napísaný príbeh alebo odborný výklad. Mám obálku a veľa strán spojených pri okraji. Po otvorení sa postupne presúvate medzi mojimi časťami.",
+            "Mám obálku a veľa strán spojených pri okraji. Pri čítaní obraciate moje papierové strany jednu po druhej. Môžem vám sprístupniť informácie bez elektrickej energie.",
+            "Po otvorení sa postupne presúvate medzi mojimi časťami. Pri čítaní obraciate moje papierové strany jednu po druhej. Vnútri môžete nájsť napísaný príbeh alebo odborný výklad."
+          ],
+          "en": [
+            "While reading you turn my paper pages one by one. Inside you may find a written story or an explanation. I have covers and many pages joined along an edge.",
+            "Inside you may find a written story or an explanation. I have covers and many pages joined along an edge. After opening me you move through my sections.",
+            "I have covers and many pages joined along an edge. While reading you turn my paper pages one by one. I can make information available without electrical power.",
+            "After opening me you move through my sections. While reading you turn my paper pages one by one. Inside you may find a written story or an explanation."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dokážem vás preniesť na miesto bez fyzického cestovania. Môžem vám sprístupniť informácie bez elektrickej energie. Po otvorení sa postupne presúvate medzi mojimi časťami.",
+            "Môžem vám sprístupniť informácie bez elektrickej energie. Po otvorení sa postupne presúvate medzi mojimi časťami. Mám obálku a veľa strán spojených pri okraji.",
+            "Po otvorení sa postupne presúvate medzi mojimi časťami. Mám obálku a veľa strán spojených pri okraji. Pri čítaní obraciate moje papierové strany jednu po druhej.",
+            "Pri čítaní obraciate moje papierové strany jednu po druhej. Vnútri môžete nájsť napísaný príbeh alebo odborný výklad. Mám obálku a veľa strán spojených pri okraji."
+          ],
+          "en": [
+            "I can take you somewhere without physically moving you. I can make information available without electrical power. After opening me you move through my sections.",
+            "I can make information available without electrical power. After opening me you move through my sections. I have covers and many pages joined along an edge.",
+            "After opening me you move through my sections. I have covers and many pages joined along an edge. While reading you turn my paper pages one by one.",
+            "While reading you turn my paper pages one by one. Inside you may find a written story or an explanation. I have covers and many pages joined along an edge."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 73
+    },
+    {
+      "id": "pen",
+      "visual_name": "pen",
+      "names": {
+        "sk": "pero",
+        "en": "pen"
+      },
+      "answers": {
+        "sk": [
+          "pero",
+          "guľôčkové pero"
+        ],
+        "en": [
+          "pen",
+          "ballpoint pen"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Často ma nájdete v škole alebo pri pracovnom stole. Pohyb vašej ruky mením na viditeľnú stopu. Som úzky predmet, ktorý sa drží medzi prstami.",
+          "Pohyb vašej ruky mením na viditeľnú stopu. Som úzky predmet, ktorý sa drží medzi prstami. Na papieri dokážem vytvoriť slová pomocou atramentu.",
+          "Som úzky predmet, ktorý sa drží medzi prstami. Na papieri dokážem vytvoriť slová pomocou atramentu. Môj malý hrot sa pri písaní dotýka povrchu.",
+          "Na papieri dokážem vytvoriť slová pomocou atramentu. Môj malý hrot sa pri písaní dotýka povrchu. Dokážem zachytiť myšlienku bez použitia obrazovky alebo klávesnice."
+        ],
+        "en": [
+          "You often find me at school or on a desk. I turn movements of your hand into visible marks. I am a narrow object held between the fingers.",
+          "I turn movements of your hand into visible marks. I am a narrow object held between the fingers. I can form written words on paper using ink.",
+          "I am a narrow object held between the fingers. I can form written words on paper using ink. My small tip touches the surface while writing.",
+          "I can form written words on paper using ink. My small tip touches the surface while writing. I can capture a thought without a screen or typing."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Na papieri dokážem vytvoriť slová pomocou atramentu. Môj malý hrot sa pri písaní dotýka povrchu. Som úzky predmet, ktorý sa drží medzi prstami.",
+            "Môj malý hrot sa pri písaní dotýka povrchu. Som úzky predmet, ktorý sa drží medzi prstami. Pohyb vašej ruky mením na viditeľnú stopu.",
+            "Som úzky predmet, ktorý sa drží medzi prstami. Na papieri dokážem vytvoriť slová pomocou atramentu. Často ma nájdete v škole alebo pri pracovnom stole.",
+            "Pohyb vašej ruky mením na viditeľnú stopu. Na papieri dokážem vytvoriť slová pomocou atramentu. Môj malý hrot sa pri písaní dotýka povrchu."
+          ],
+          "en": [
+            "I can form written words on paper using ink. My small tip touches the surface while writing. I am a narrow object held between the fingers.",
+            "My small tip touches the surface while writing. I am a narrow object held between the fingers. I turn movements of your hand into visible marks.",
+            "I am a narrow object held between the fingers. I can form written words on paper using ink. You often find me at school or on a desk.",
+            "I turn movements of your hand into visible marks. I can form written words on paper using ink. My small tip touches the surface while writing."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dokážem zachytiť myšlienku bez použitia obrazovky alebo klávesnice. Často ma nájdete v škole alebo pri pracovnom stole. Pohyb vašej ruky mením na viditeľnú stopu.",
+            "Často ma nájdete v škole alebo pri pracovnom stole. Pohyb vašej ruky mením na viditeľnú stopu. Som úzky predmet, ktorý sa drží medzi prstami.",
+            "Pohyb vašej ruky mením na viditeľnú stopu. Som úzky predmet, ktorý sa drží medzi prstami. Na papieri dokážem vytvoriť slová pomocou atramentu.",
+            "Na papieri dokážem vytvoriť slová pomocou atramentu. Môj malý hrot sa pri písaní dotýka povrchu. Som úzky predmet, ktorý sa drží medzi prstami."
+          ],
+          "en": [
+            "I can capture a thought without a screen or typing. You often find me at school or on a desk. I turn movements of your hand into visible marks.",
+            "You often find me at school or on a desk. I turn movements of your hand into visible marks. I am a narrow object held between the fingers.",
+            "I turn movements of your hand into visible marks. I am a narrow object held between the fingers. I can form written words on paper using ink.",
+            "I can form written words on paper using ink. My small tip touches the surface while writing. I am a narrow object held between the fingers."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": null
+    },
+    {
+      "id": "phone",
+      "visual_name": "cell phone",
+      "names": {
+        "sk": "telefón",
+        "en": "phone"
+      },
+      "answers": {
+        "sk": [
+          "telefón",
+          "mobil",
+          "mobilný telefón"
+        ],
+        "en": [
+          "phone",
+          "cell phone",
+          "mobile phone",
+          "smartphone"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham ľuďom, ktorí sa nenachádzajú na rovnakom mieste. Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou. Často mám plochý displej a zmestím sa do vrecka.",
+          "Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou. Často mám plochý displej a zmestím sa do vrecka. Môžete pomocou mňa niekomu zavolať alebo poslať správu.",
+          "Často mám plochý displej a zmestím sa do vrecka. Môžete pomocou mňa niekomu zavolať alebo poslať správu. Na používanie potrebujem energiu uloženú vo svojej batérii.",
+          "Môžete pomocou mňa niekomu zavolať alebo poslať správu. Na používanie potrebujem energiu uloženú vo svojej batérii. Dokážem spojiť vzdialené hlasy bez priameho stretnutia ľudí."
+        ],
+        "en": [
+          "I help people who are not in the same place. I can announce events with sound or a vibration. I often have a flat screen and fit in a pocket.",
+          "I can announce events with sound or a vibration. I often have a flat screen and fit in a pocket. You can use me to call someone or send messages.",
+          "I often have a flat screen and fit in a pocket. You can use me to call someone or send messages. I need energy stored in my battery to operate.",
+          "You can use me to call someone or send messages. I need energy stored in my battery to operate. I can connect distant voices without people meeting directly."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete pomocou mňa niekomu zavolať alebo poslať správu. Na používanie potrebujem energiu uloženú vo svojej batérii. Často mám plochý displej a zmestím sa do vrecka.",
+            "Na používanie potrebujem energiu uloženú vo svojej batérii. Často mám plochý displej a zmestím sa do vrecka. Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou.",
+            "Často mám plochý displej a zmestím sa do vrecka. Môžete pomocou mňa niekomu zavolať alebo poslať správu. Pomáham ľuďom, ktorí sa nenachádzajú na rovnakom mieste.",
+            "Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou. Môžete pomocou mňa niekomu zavolať alebo poslať správu. Na používanie potrebujem energiu uloženú vo svojej batérii."
+          ],
+          "en": [
+            "You can use me to call someone or send messages. I need energy stored in my battery to operate. I often have a flat screen and fit in a pocket.",
+            "I need energy stored in my battery to operate. I often have a flat screen and fit in a pocket. I can announce events with sound or a vibration.",
+            "I often have a flat screen and fit in a pocket. You can use me to call someone or send messages. I help people who are not in the same place.",
+            "I can announce events with sound or a vibration. You can use me to call someone or send messages. I need energy stored in my battery to operate."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dokážem spojiť vzdialené hlasy bez priameho stretnutia ľudí. Pomáham ľuďom, ktorí sa nenachádzajú na rovnakom mieste. Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou.",
+            "Pomáham ľuďom, ktorí sa nenachádzajú na rovnakom mieste. Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou. Často mám plochý displej a zmestím sa do vrecka.",
+            "Môžem upozorniť na udalosť zvukom alebo krátkou vibráciou. Často mám plochý displej a zmestím sa do vrecka. Môžete pomocou mňa niekomu zavolať alebo poslať správu.",
+            "Môžete pomocou mňa niekomu zavolať alebo poslať správu. Na používanie potrebujem energiu uloženú vo svojej batérii. Často mám plochý displej a zmestím sa do vrecka."
+          ],
+          "en": [
+            "I can connect distant voices without people meeting directly. I help people who are not in the same place. I can announce events with sound or a vibration.",
+            "I help people who are not in the same place. I can announce events with sound or a vibration. I often have a flat screen and fit in a pocket.",
+            "I can announce events with sound or a vibration. I often have a flat screen and fit in a pocket. You can use me to call someone or send messages.",
+            "You can use me to call someone or send messages. I need energy stored in my battery to operate. I often have a flat screen and fit in a pocket."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 67
+    },
+    {
+      "id": "key",
+      "visual_name": "key",
+      "names": {
+        "sk": "kľúč",
+        "en": "key"
+      },
+      "answers": {
+        "sk": [
+          "kľúč",
+          "kľúčik"
+        ],
+        "en": [
+          "key",
+          "door key"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Ľudia ma často kontrolujú pred odchodom zo svojho domu. Môj tvar musí presne spolupracovať s iným predmetom. Bývam malý a často som vyrobený z kovu.",
+          "Môj tvar musí presne spolupracovať s iným predmetom. Bývam malý a často som vyrobený z kovu. Po vložení do zámku môžem pomôcť odomknúť dvere.",
+          "Bývam malý a často som vyrobený z kovu. Po vložení do zámku môžem pomôcť odomknúť dvere. Niekedy cestujem s podobnými predmetmi na spoločnom krúžku.",
+          "Po vložení do zámku môžem pomôcť odomknúť dvere. Niekedy cestujem s podobnými predmetmi na spoločnom krúžku. Aj veľmi malá vec môže rozhodnúť o vašom prístupe."
+        ],
+        "en": [
+          "People often check for me before leaving their home. My shape must fit another object quite precisely. I am small and often made out of metal.",
+          "My shape must fit another object quite precisely. I am small and often made out of metal. After insertion into a lock I can unlock a door.",
+          "I am small and often made out of metal. After insertion into a lock I can unlock a door. Sometimes I travel with similar objects on one ring.",
+          "After insertion into a lock I can unlock a door. Sometimes I travel with similar objects on one ring. Even a very small thing can determine your access."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Po vložení do zámku môžem pomôcť odomknúť dvere. Niekedy cestujem s podobnými predmetmi na spoločnom krúžku. Bývam malý a často som vyrobený z kovu.",
+            "Niekedy cestujem s podobnými predmetmi na spoločnom krúžku. Bývam malý a často som vyrobený z kovu. Môj tvar musí presne spolupracovať s iným predmetom.",
+            "Bývam malý a často som vyrobený z kovu. Po vložení do zámku môžem pomôcť odomknúť dvere. Ľudia ma často kontrolujú pred odchodom zo svojho domu.",
+            "Môj tvar musí presne spolupracovať s iným predmetom. Po vložení do zámku môžem pomôcť odomknúť dvere. Niekedy cestujem s podobnými predmetmi na spoločnom krúžku."
+          ],
+          "en": [
+            "After insertion into a lock I can unlock a door. Sometimes I travel with similar objects on one ring. I am small and often made out of metal.",
+            "Sometimes I travel with similar objects on one ring. I am small and often made out of metal. My shape must fit another object quite precisely.",
+            "I am small and often made out of metal. After insertion into a lock I can unlock a door. People often check for me before leaving their home.",
+            "My shape must fit another object quite precisely. After insertion into a lock I can unlock a door. Sometimes I travel with similar objects on one ring."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Aj veľmi malá vec môže rozhodnúť o vašom prístupe. Ľudia ma často kontrolujú pred odchodom zo svojho domu. Môj tvar musí presne spolupracovať s iným predmetom.",
+            "Ľudia ma často kontrolujú pred odchodom zo svojho domu. Môj tvar musí presne spolupracovať s iným predmetom. Bývam malý a často som vyrobený z kovu.",
+            "Môj tvar musí presne spolupracovať s iným predmetom. Bývam malý a často som vyrobený z kovu. Po vložení do zámku môžem pomôcť odomknúť dvere.",
+            "Po vložení do zámku môžem pomôcť odomknúť dvere. Niekedy cestujem s podobnými predmetmi na spoločnom krúžku. Bývam malý a často som vyrobený z kovu."
+          ],
+          "en": [
+            "Even a very small thing can determine your access. People often check for me before leaving their home. My shape must fit another object quite precisely.",
+            "People often check for me before leaving their home. My shape must fit another object quite precisely. I am small and often made out of metal.",
+            "My shape must fit another object quite precisely. I am small and often made out of metal. After insertion into a lock I can unlock a door.",
+            "After insertion into a lock I can unlock a door. Sometimes I travel with similar objects on one ring. I am small and often made out of metal."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": null
+    },
+    {
+      "id": "ball",
+      "visual_name": "ball",
+      "names": {
+        "sk": "loptička",
+        "en": "ball"
+      },
+      "answers": {
+        "sk": [
+          "loptička",
+          "lopta"
+        ],
+        "en": [
+          "ball",
+          "small ball"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pri hre sa často presúvam medzi viacerými ľuďmi. Moja poloha sa môže zmeniť jediným pohybom ruky. Môj tvar býva približne guľatý zo všetkých strán.",
+          "Moja poloha sa môže zmeniť jediným pohybom ruky. Môj tvar býva približne guľatý zo všetkých strán. Môžete ma hodiť, chytiť alebo kotúľať po zemi.",
+          "Môj tvar býva približne guľatý zo všetkých strán. Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri rôznych športoch sa moja veľkosť a povrch líšia.",
+          "Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri rôznych športoch sa moja veľkosť a povrch líšia. Nemám jeden trvalý horný a jeden dolný koniec."
+        ],
+        "en": [
+          "During games I often move between several different people. One movement of a hand can change my position. My shape is approximately round from every side.",
+          "One movement of a hand can change my position. My shape is approximately round from every side. You can throw me, catch me, or roll me along.",
+          "My shape is approximately round from every side. You can throw me, catch me, or roll me along. My size and surface vary between different sports.",
+          "You can throw me, catch me, or roll me along. My size and surface vary between different sports. I have no permanent top and no permanent bottom."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri rôznych športoch sa moja veľkosť a povrch líšia. Môj tvar býva približne guľatý zo všetkých strán.",
+            "Pri rôznych športoch sa moja veľkosť a povrch líšia. Môj tvar býva približne guľatý zo všetkých strán. Moja poloha sa môže zmeniť jediným pohybom ruky.",
+            "Môj tvar býva približne guľatý zo všetkých strán. Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri hre sa často presúvam medzi viacerými ľuďmi.",
+            "Moja poloha sa môže zmeniť jediným pohybom ruky. Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri rôznych športoch sa moja veľkosť a povrch líšia."
+          ],
+          "en": [
+            "You can throw me, catch me, or roll me along. My size and surface vary between different sports. My shape is approximately round from every side.",
+            "My size and surface vary between different sports. My shape is approximately round from every side. One movement of a hand can change my position.",
+            "My shape is approximately round from every side. You can throw me, catch me, or roll me along. During games I often move between several different people.",
+            "One movement of a hand can change my position. You can throw me, catch me, or roll me along. My size and surface vary between different sports."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Nemám jeden trvalý horný a jeden dolný koniec. Pri hre sa často presúvam medzi viacerými ľuďmi. Moja poloha sa môže zmeniť jediným pohybom ruky.",
+            "Pri hre sa často presúvam medzi viacerými ľuďmi. Moja poloha sa môže zmeniť jediným pohybom ruky. Môj tvar býva približne guľatý zo všetkých strán.",
+            "Moja poloha sa môže zmeniť jediným pohybom ruky. Môj tvar býva približne guľatý zo všetkých strán. Môžete ma hodiť, chytiť alebo kotúľať po zemi.",
+            "Môžete ma hodiť, chytiť alebo kotúľať po zemi. Pri rôznych športoch sa moja veľkosť a povrch líšia. Môj tvar býva približne guľatý zo všetkých strán."
+          ],
+          "en": [
+            "I have no permanent top and no permanent bottom. During games I often move between several different people. One movement of a hand can change my position.",
+            "During games I often move between several different people. One movement of a hand can change my position. My shape is approximately round from every side.",
+            "One movement of a hand can change my position. My shape is approximately round from every side. You can throw me, catch me, or roll me along.",
+            "You can throw me, catch me, or roll me along. My size and surface vary between different sports. My shape is approximately round from every side."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 32
+    },
+    {
+      "id": "scissors",
+      "visual_name": "scissors",
+      "names": {
+        "sk": "nožnice",
+        "en": "scissors"
+      },
+      "answers": {
+        "sk": [
+          "nožnice"
+        ],
+        "en": [
+          "scissors",
+          "pair of scissors"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham zmeniť veľký kus materiálu na menšie časti. Pri práci sa moje dve časti pohybujú proti sebe. Dva ostré okraje sú spojené pohyblivým stredovým bodom.",
+          "Pri práci sa moje dve časti pohybujú proti sebe. Dva ostré okraje sú spojené pohyblivým stredovým bodom. Môžete so mnou strihať papier alebo vhodnú látku.",
+          "Dva ostré okraje sú spojené pohyblivým stredovým bodom. Môžete so mnou strihať papier alebo vhodnú látku. Prsty sa pri používaní vkladajú do otvorov na držanie.",
+          "Môžete so mnou strihať papier alebo vhodnú látku. Prsty sa pri používaní vkladajú do otvorov na držanie. Oddelenie vzniká spoluprácou dvoch častí, nie iba jednej."
+        ],
+        "en": [
+          "I help turn a large piece of material into smaller pieces. My two parts move against each other while working. Two sharp edges meet around a moving central joint.",
+          "My two parts move against each other while working. Two sharp edges meet around a moving central joint. You can use me to cut paper or suitable fabric.",
+          "Two sharp edges meet around a moving central joint. You can use me to cut paper or suitable fabric. Your fingers go through openings used to hold me.",
+          "You can use me to cut paper or suitable fabric. Your fingers go through openings used to hold me. Separation happens through two parts cooperating rather than one."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete so mnou strihať papier alebo vhodnú látku. Prsty sa pri používaní vkladajú do otvorov na držanie. Dva ostré okraje sú spojené pohyblivým stredovým bodom.",
+            "Prsty sa pri používaní vkladajú do otvorov na držanie. Dva ostré okraje sú spojené pohyblivým stredovým bodom. Pri práci sa moje dve časti pohybujú proti sebe.",
+            "Dva ostré okraje sú spojené pohyblivým stredovým bodom. Môžete so mnou strihať papier alebo vhodnú látku. Pomáham zmeniť veľký kus materiálu na menšie časti.",
+            "Pri práci sa moje dve časti pohybujú proti sebe. Môžete so mnou strihať papier alebo vhodnú látku. Prsty sa pri používaní vkladajú do otvorov na držanie."
+          ],
+          "en": [
+            "You can use me to cut paper or suitable fabric. Your fingers go through openings used to hold me. Two sharp edges meet around a moving central joint.",
+            "Your fingers go through openings used to hold me. Two sharp edges meet around a moving central joint. My two parts move against each other while working.",
+            "Two sharp edges meet around a moving central joint. You can use me to cut paper or suitable fabric. I help turn a large piece of material into smaller pieces.",
+            "My two parts move against each other while working. You can use me to cut paper or suitable fabric. Your fingers go through openings used to hold me."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Oddelenie vzniká spoluprácou dvoch častí, nie iba jednej. Pomáham zmeniť veľký kus materiálu na menšie časti. Pri práci sa moje dve časti pohybujú proti sebe.",
+            "Pomáham zmeniť veľký kus materiálu na menšie časti. Pri práci sa moje dve časti pohybujú proti sebe. Dva ostré okraje sú spojené pohyblivým stredovým bodom.",
+            "Pri práci sa moje dve časti pohybujú proti sebe. Dva ostré okraje sú spojené pohyblivým stredovým bodom. Môžete so mnou strihať papier alebo vhodnú látku.",
+            "Môžete so mnou strihať papier alebo vhodnú látku. Prsty sa pri používaní vkladajú do otvorov na držanie. Dva ostré okraje sú spojené pohyblivým stredovým bodom."
+          ],
+          "en": [
+            "Separation happens through two parts cooperating rather than one. I help turn a large piece of material into smaller pieces. My two parts move against each other while working.",
+            "I help turn a large piece of material into smaller pieces. My two parts move against each other while working. Two sharp edges meet around a moving central joint.",
+            "My two parts move against each other while working. Two sharp edges meet around a moving central joint. You can use me to cut paper or suitable fabric.",
+            "You can use me to cut paper or suitable fabric. Your fingers go through openings used to hold me. Two sharp edges meet around a moving central joint."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 76
+    },
+    {
+      "id": "fork",
+      "visual_name": "fork",
+      "names": {
+        "sk": "vidlička",
+        "en": "fork"
+      },
+      "answers": {
+        "sk": [
+          "vidlička"
+        ],
+        "en": [
+          "fork"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pri prestretom stole mám svoje obvyklé miesto. Pomáham premiestniť malé kúsky jedla smerom k ústam. Na konci mojej rúčky je niekoľko úzkych hrotov.",
+          "Pomáham premiestniť malé kúsky jedla smerom k ústam. Na konci mojej rúčky je niekoľko úzkych hrotov. Jedlo sa dá napichnúť na moje kovové zuby.",
+          "Na konci mojej rúčky je niekoľko úzkych hrotov. Jedlo sa dá napichnúť na moje kovové zuby. Často ma používate spolu s ďalším jedálenským príborom.",
+          "Jedlo sa dá napichnúť na moje kovové zuby. Často ma používate spolu s ďalším jedálenským príborom. To, čo držím, nemusí ležať na súvislej ploche."
+        ],
+        "en": [
+          "I have a familiar place on a table set for a meal. I help move small pieces of food towards your mouth. Several narrow prongs sit at the end of my handle.",
+          "I help move small pieces of food towards your mouth. Several narrow prongs sit at the end of my handle. Food can be held by piercing it with my teeth.",
+          "Several narrow prongs sit at the end of my handle. Food can be held by piercing it with my teeth. I am often used alongside another piece of cutlery.",
+          "Food can be held by piercing it with my teeth. I am often used alongside another piece of cutlery. What I hold does not need a continuous supporting surface."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Jedlo sa dá napichnúť na moje kovové zuby. Často ma používate spolu s ďalším jedálenským príborom. Na konci mojej rúčky je niekoľko úzkych hrotov.",
+            "Často ma používate spolu s ďalším jedálenským príborom. Na konci mojej rúčky je niekoľko úzkych hrotov. Pomáham premiestniť malé kúsky jedla smerom k ústam.",
+            "Na konci mojej rúčky je niekoľko úzkych hrotov. Jedlo sa dá napichnúť na moje kovové zuby. Pri prestretom stole mám svoje obvyklé miesto.",
+            "Pomáham premiestniť malé kúsky jedla smerom k ústam. Jedlo sa dá napichnúť na moje kovové zuby. Často ma používate spolu s ďalším jedálenským príborom."
+          ],
+          "en": [
+            "Food can be held by piercing it with my teeth. I am often used alongside another piece of cutlery. Several narrow prongs sit at the end of my handle.",
+            "I am often used alongside another piece of cutlery. Several narrow prongs sit at the end of my handle. I help move small pieces of food towards your mouth.",
+            "Several narrow prongs sit at the end of my handle. Food can be held by piercing it with my teeth. I have a familiar place on a table set for a meal.",
+            "I help move small pieces of food towards your mouth. Food can be held by piercing it with my teeth. I am often used alongside another piece of cutlery."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "To, čo držím, nemusí ležať na súvislej ploche. Pri prestretom stole mám svoje obvyklé miesto. Pomáham premiestniť malé kúsky jedla smerom k ústam.",
+            "Pri prestretom stole mám svoje obvyklé miesto. Pomáham premiestniť malé kúsky jedla smerom k ústam. Na konci mojej rúčky je niekoľko úzkych hrotov.",
+            "Pomáham premiestniť malé kúsky jedla smerom k ústam. Na konci mojej rúčky je niekoľko úzkych hrotov. Jedlo sa dá napichnúť na moje kovové zuby.",
+            "Jedlo sa dá napichnúť na moje kovové zuby. Často ma používate spolu s ďalším jedálenským príborom. Na konci mojej rúčky je niekoľko úzkych hrotov."
+          ],
+          "en": [
+            "What I hold does not need a continuous supporting surface. I have a familiar place on a table set for a meal. I help move small pieces of food towards your mouth.",
+            "I have a familiar place on a table set for a meal. I help move small pieces of food towards your mouth. Several narrow prongs sit at the end of my handle.",
+            "I help move small pieces of food towards your mouth. Several narrow prongs sit at the end of my handle. Food can be held by piercing it with my teeth.",
+            "Food can be held by piercing it with my teeth. I am often used alongside another piece of cutlery. Several narrow prongs sit at the end of my handle."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 42
+    },
+    {
+      "id": "bowl",
+      "visual_name": "bowl",
+      "names": {
+        "sk": "miska",
+        "en": "bowl"
+      },
+      "answers": {
+        "sk": [
+          "miska",
+          "misa"
+        ],
+        "en": [
+          "bowl"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pri príprave alebo podávaní jedla poskytujem vnútorný priestor. Moje steny pomáhajú udržať obsah na jednom mieste. Som otvorená hore a moje okraje sú zdvihnuté.",
+          "Moje steny pomáhajú udržať obsah na jednom mieste. Som otvorená hore a moje okraje sú zdvihnuté. Môžete do mňa nasypať cereálie alebo naliať polievku.",
+          "Som otvorená hore a moje okraje sú zdvihnuté. Môžete do mňa nasypať cereálie alebo naliať polievku. Na stole zvyčajne stojím na svojej spodnej časti.",
+          "Môžete do mňa nasypať cereálie alebo naliať polievku. Na stole zvyčajne stojím na svojej spodnej časti. Na rozdiel od rovnej plochy viem zachytiť aj tekutinu."
+        ],
+        "en": [
+          "I provide space when food is prepared or served. My walls help keep my contents in one place. I am open at the top with raised sides.",
+          "My walls help keep my contents in one place. I am open at the top with raised sides. You can put cereal in me or pour in soup.",
+          "I am open at the top with raised sides. You can put cereal in me or pour in soup. I normally rest on my lower part on a table.",
+          "You can put cereal in me or pour in soup. I normally rest on my lower part on a table. Unlike a flat surface I can also contain liquid."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete do mňa nasypať cereálie alebo naliať polievku. Na stole zvyčajne stojím na svojej spodnej časti. Som otvorená hore a moje okraje sú zdvihnuté.",
+            "Na stole zvyčajne stojím na svojej spodnej časti. Som otvorená hore a moje okraje sú zdvihnuté. Moje steny pomáhajú udržať obsah na jednom mieste.",
+            "Som otvorená hore a moje okraje sú zdvihnuté. Môžete do mňa nasypať cereálie alebo naliať polievku. Pri príprave alebo podávaní jedla poskytujem vnútorný priestor.",
+            "Moje steny pomáhajú udržať obsah na jednom mieste. Môžete do mňa nasypať cereálie alebo naliať polievku. Na stole zvyčajne stojím na svojej spodnej časti."
+          ],
+          "en": [
+            "You can put cereal in me or pour in soup. I normally rest on my lower part on a table. I am open at the top with raised sides.",
+            "I normally rest on my lower part on a table. I am open at the top with raised sides. My walls help keep my contents in one place.",
+            "I am open at the top with raised sides. You can put cereal in me or pour in soup. I provide space when food is prepared or served.",
+            "My walls help keep my contents in one place. You can put cereal in me or pour in soup. I normally rest on my lower part on a table."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Na rozdiel od rovnej plochy viem zachytiť aj tekutinu. Pri príprave alebo podávaní jedla poskytujem vnútorný priestor. Moje steny pomáhajú udržať obsah na jednom mieste.",
+            "Pri príprave alebo podávaní jedla poskytujem vnútorný priestor. Moje steny pomáhajú udržať obsah na jednom mieste. Som otvorená hore a moje okraje sú zdvihnuté.",
+            "Moje steny pomáhajú udržať obsah na jednom mieste. Som otvorená hore a moje okraje sú zdvihnuté. Môžete do mňa nasypať cereálie alebo naliať polievku.",
+            "Môžete do mňa nasypať cereálie alebo naliať polievku. Na stole zvyčajne stojím na svojej spodnej časti. Som otvorená hore a moje okraje sú zdvihnuté."
+          ],
+          "en": [
+            "Unlike a flat surface I can also contain liquid. I provide space when food is prepared or served. My walls help keep my contents in one place.",
+            "I provide space when food is prepared or served. My walls help keep my contents in one place. I am open at the top with raised sides.",
+            "My walls help keep my contents in one place. I am open at the top with raised sides. You can put cereal in me or pour in soup.",
+            "You can put cereal in me or pour in soup. I normally rest on my lower part on a table. I am open at the top with raised sides."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 45
+    },
+    {
+      "id": "plate",
+      "visual_name": "plate",
+      "names": {
+        "sk": "tanier",
+        "en": "plate"
+      },
+      "answers": {
+        "sk": [
+          "tanier"
+        ],
+        "en": [
+          "plate"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pri jedle vytváram pre každého človeka vlastné miesto. Môj obsah sa na mňa zvyčajne položí zhora. Mám širokú strednú plochu a často nízky okraj.",
+          "Môj obsah sa na mňa zvyčajne položí zhora. Mám širokú strednú plochu a často nízky okraj. Na môj povrch si môžete naservírovať hlavné jedlo.",
+          "Mám širokú strednú plochu a často nízky okraj. Na môj povrch si môžete naservírovať hlavné jedlo. Bývam položený priamo na stole pred sediacim človekom.",
+          "Na môj povrch si môžete naservírovať hlavné jedlo. Bývam položený priamo na stole pred sediacim človekom. Sám nejem, ale počas jedla podporujem to, čo jete."
+        ],
+        "en": [
+          "At a meal I provide each person with their own place. My contents are usually placed onto me from above. I have a broad central surface and often a low rim.",
+          "My contents are usually placed onto me from above. I have a broad central surface and often a low rim. You can serve a main meal onto my surface.",
+          "I have a broad central surface and often a low rim. You can serve a main meal onto my surface. I usually lie on the table in front of someone.",
+          "You can serve a main meal onto my surface. I usually lie on the table in front of someone. I do not eat but support what you are eating."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Na môj povrch si môžete naservírovať hlavné jedlo. Bývam položený priamo na stole pred sediacim človekom. Mám širokú strednú plochu a často nízky okraj.",
+            "Bývam položený priamo na stole pred sediacim človekom. Mám širokú strednú plochu a často nízky okraj. Môj obsah sa na mňa zvyčajne položí zhora.",
+            "Mám širokú strednú plochu a často nízky okraj. Na môj povrch si môžete naservírovať hlavné jedlo. Pri jedle vytváram pre každého človeka vlastné miesto.",
+            "Môj obsah sa na mňa zvyčajne položí zhora. Na môj povrch si môžete naservírovať hlavné jedlo. Bývam položený priamo na stole pred sediacim človekom."
+          ],
+          "en": [
+            "You can serve a main meal onto my surface. I usually lie on the table in front of someone. I have a broad central surface and often a low rim.",
+            "I usually lie on the table in front of someone. I have a broad central surface and often a low rim. My contents are usually placed onto me from above.",
+            "I have a broad central surface and often a low rim. You can serve a main meal onto my surface. At a meal I provide each person with their own place.",
+            "My contents are usually placed onto me from above. You can serve a main meal onto my surface. I usually lie on the table in front of someone."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Sám nejem, ale počas jedla podporujem to, čo jete. Pri jedle vytváram pre každého človeka vlastné miesto. Môj obsah sa na mňa zvyčajne položí zhora.",
+            "Pri jedle vytváram pre každého človeka vlastné miesto. Môj obsah sa na mňa zvyčajne položí zhora. Mám širokú strednú plochu a často nízky okraj.",
+            "Môj obsah sa na mňa zvyčajne položí zhora. Mám širokú strednú plochu a často nízky okraj. Na môj povrch si môžete naservírovať hlavné jedlo.",
+            "Na môj povrch si môžete naservírovať hlavné jedlo. Bývam položený priamo na stole pred sediacim človekom. Mám širokú strednú plochu a často nízky okraj."
+          ],
+          "en": [
+            "I do not eat but support what you are eating. At a meal I provide each person with their own place. My contents are usually placed onto me from above.",
+            "At a meal I provide each person with their own place. My contents are usually placed onto me from above. I have a broad central surface and often a low rim.",
+            "My contents are usually placed onto me from above. I have a broad central surface and often a low rim. You can serve a main meal onto my surface.",
+            "You can serve a main meal onto my surface. I usually lie on the table in front of someone. I have a broad central surface and often a low rim."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": null
+    },
+    {
+      "id": "remote",
+      "visual_name": "remote control",
+      "names": {
+        "sk": "diaľkový ovládač",
+        "en": "remote control"
+      },
+      "answers": {
+        "sk": [
+          "diaľkový ovládač",
+          "ovládač"
+        ],
+        "en": [
+          "remote",
+          "remote control"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham meniť správanie zariadenia, ku ktorému práve nejdete. Môj účinok si často všimnete na vzdialenej obrazovke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi.",
+          "Môj účinok si často všimnete na vzdialenej obrazovke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi. Môžete pomocou mňa meniť hlasitosť alebo televízny program.",
+          "Na mojom povrchu býva niekoľko tlačidiel so symbolmi. Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pri používaní ma často držíte v jednej ruke.",
+          "Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pri používaní ma často držíte v jednej ruke. Malý pohyb prsta môže spôsobiť zmenu niekde inde."
+        ],
+        "en": [
+          "I change a device without you walking over to it. You often notice my effect on a distant screen. My surface often carries several buttons marked with symbols.",
+          "You often notice my effect on a distant screen. My surface often carries several buttons marked with symbols. You can use me to change volume or television channels.",
+          "My surface often carries several buttons marked with symbols. You can use me to change volume or television channels. People often hold me in one hand while using me.",
+          "You can use me to change volume or television channels. People often hold me in one hand while using me. A small finger movement can cause a change elsewhere."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pri používaní ma často držíte v jednej ruke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi.",
+            "Pri používaní ma často držíte v jednej ruke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi. Môj účinok si často všimnete na vzdialenej obrazovke.",
+            "Na mojom povrchu býva niekoľko tlačidiel so symbolmi. Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pomáham meniť správanie zariadenia, ku ktorému práve nejdete.",
+            "Môj účinok si často všimnete na vzdialenej obrazovke. Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pri používaní ma často držíte v jednej ruke."
+          ],
+          "en": [
+            "You can use me to change volume or television channels. People often hold me in one hand while using me. My surface often carries several buttons marked with symbols.",
+            "People often hold me in one hand while using me. My surface often carries several buttons marked with symbols. You often notice my effect on a distant screen.",
+            "My surface often carries several buttons marked with symbols. You can use me to change volume or television channels. I change a device without you walking over to it.",
+            "You often notice my effect on a distant screen. You can use me to change volume or television channels. People often hold me in one hand while using me."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Malý pohyb prsta môže spôsobiť zmenu niekde inde. Pomáham meniť správanie zariadenia, ku ktorému práve nejdete. Môj účinok si často všimnete na vzdialenej obrazovke.",
+            "Pomáham meniť správanie zariadenia, ku ktorému práve nejdete. Môj účinok si často všimnete na vzdialenej obrazovke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi.",
+            "Môj účinok si často všimnete na vzdialenej obrazovke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi. Môžete pomocou mňa meniť hlasitosť alebo televízny program.",
+            "Môžete pomocou mňa meniť hlasitosť alebo televízny program. Pri používaní ma často držíte v jednej ruke. Na mojom povrchu býva niekoľko tlačidiel so symbolmi."
+          ],
+          "en": [
+            "A small finger movement can cause a change elsewhere. I change a device without you walking over to it. You often notice my effect on a distant screen.",
+            "I change a device without you walking over to it. You often notice my effect on a distant screen. My surface often carries several buttons marked with symbols.",
+            "You often notice my effect on a distant screen. My surface often carries several buttons marked with symbols. You can use me to change volume or television channels.",
+            "You can use me to change volume or television channels. People often hold me in one hand while using me. My surface often carries several buttons marked with symbols."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 65
+    },
+    {
+      "id": "mouse",
+      "visual_name": "computer mouse",
+      "names": {
+        "sk": "počítačová myš",
+        "en": "computer mouse"
+      },
+      "answers": {
+        "sk": [
+          "myš",
+          "počítačová myš"
+        ],
+        "en": [
+          "mouse",
+          "computer mouse"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Na pracovnom stole pomáham komunikovať s digitálnym prostredím. Pohyb vašej ruky sa prejaví na neďalekej obrazovke. Bývam malý predmet s tlačidlami pod prstami.",
+          "Pohyb vašej ruky sa prejaví na neďalekej obrazovke. Bývam malý predmet s tlačidlami pod prstami. Ovládam ukazovateľ a umožňujem vyberať položky kliknutím.",
+          "Bývam malý predmet s tlačidlami pod prstami. Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Často sa posúvam po rovnej podložke vedľa klávesnice.",
+          "Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Často sa posúvam po rovnej podložke vedľa klávesnice. Nemusíte sa dotknúť samotného obrázka, ktorý chcete vybrať."
+        ],
+        "en": [
+          "On a desk I help you interact with a digital environment. Movements of your hand appear on a nearby screen. I am a small object with buttons beneath your fingers.",
+          "Movements of your hand appear on a nearby screen. I am a small object with buttons beneath your fingers. I control a pointer and let you select items by clicking.",
+          "I am a small object with buttons beneath your fingers. I control a pointer and let you select items by clicking. I often move across a flat surface beside typing keys.",
+          "I control a pointer and let you select items by clicking. I often move across a flat surface beside typing keys. You need not touch the image you want to select."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Často sa posúvam po rovnej podložke vedľa klávesnice. Bývam malý predmet s tlačidlami pod prstami.",
+            "Často sa posúvam po rovnej podložke vedľa klávesnice. Bývam malý predmet s tlačidlami pod prstami. Pohyb vašej ruky sa prejaví na neďalekej obrazovke.",
+            "Bývam malý predmet s tlačidlami pod prstami. Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Na pracovnom stole pomáham komunikovať s digitálnym prostredím.",
+            "Pohyb vašej ruky sa prejaví na neďalekej obrazovke. Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Často sa posúvam po rovnej podložke vedľa klávesnice."
+          ],
+          "en": [
+            "I control a pointer and let you select items by clicking. I often move across a flat surface beside typing keys. I am a small object with buttons beneath your fingers.",
+            "I often move across a flat surface beside typing keys. I am a small object with buttons beneath your fingers. Movements of your hand appear on a nearby screen.",
+            "I am a small object with buttons beneath your fingers. I control a pointer and let you select items by clicking. On a desk I help you interact with a digital environment.",
+            "Movements of your hand appear on a nearby screen. I control a pointer and let you select items by clicking. I often move across a flat surface beside typing keys."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Nemusíte sa dotknúť samotného obrázka, ktorý chcete vybrať. Na pracovnom stole pomáham komunikovať s digitálnym prostredím. Pohyb vašej ruky sa prejaví na neďalekej obrazovke.",
+            "Na pracovnom stole pomáham komunikovať s digitálnym prostredím. Pohyb vašej ruky sa prejaví na neďalekej obrazovke. Bývam malý predmet s tlačidlami pod prstami.",
+            "Pohyb vašej ruky sa prejaví na neďalekej obrazovke. Bývam malý predmet s tlačidlami pod prstami. Ovládam ukazovateľ a umožňujem vyberať položky kliknutím.",
+            "Ovládam ukazovateľ a umožňujem vyberať položky kliknutím. Často sa posúvam po rovnej podložke vedľa klávesnice. Bývam malý predmet s tlačidlami pod prstami."
+          ],
+          "en": [
+            "You need not touch the image you want to select. On a desk I help you interact with a digital environment. Movements of your hand appear on a nearby screen.",
+            "On a desk I help you interact with a digital environment. Movements of your hand appear on a nearby screen. I am a small object with buttons beneath your fingers.",
+            "Movements of your hand appear on a nearby screen. I am a small object with buttons beneath your fingers. I control a pointer and let you select items by clicking.",
+            "I control a pointer and let you select items by clicking. I often move across a flat surface beside typing keys. I am a small object with buttons beneath your fingers."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 64
+    },
+    {
+      "id": "keyboard",
+      "visual_name": "keyboard",
+      "names": {
+        "sk": "klávesnica",
+        "en": "keyboard"
+      },
+      "answers": {
+        "sk": [
+          "klávesnica"
+        ],
+        "en": [
+          "keyboard",
+          "computer keyboard"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham odovzdávať text a príkazy elektronickému zariadeniu. Moje jednotlivé časti sa stláčajú samostatne vašimi prstami. Na širokom povrchu mám usporiadané rady označených tlačidiel.",
+          "Moje jednotlivé časti sa stláčajú samostatne vašimi prstami. Na širokom povrchu mám usporiadané rady označených tlačidiel. Môžete na mne písať písmená, čísla a rôzne znaky.",
+          "Na širokom povrchu mám usporiadané rady označených tlačidiel. Môžete na mne písať písmená, čísla a rôzne znaky. Na väčšine mojich tlačidiel nájdete vytlačené značky.",
+          "Môžete na mne písať písmená, čísla a rôzne znaky. Na väčšine mojich tlačidiel nájdete vytlačené značky. Myšlienka sa môže zmeniť na riadok bez atramentu."
+        ],
+        "en": [
+          "I pass text and commands to an electronic device. Your fingers press my individual parts one at a time. Rows of labelled buttons are arranged across my surface.",
+          "Your fingers press my individual parts one at a time. Rows of labelled buttons are arranged across my surface. You can type letters, numbers, and symbols using me.",
+          "Rows of labelled buttons are arranged across my surface. You can type letters, numbers, and symbols using me. Most of my buttons have their characters printed on them.",
+          "You can type letters, numbers, and symbols using me. Most of my buttons have their characters printed on them. A thought can become a line without any ink."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete na mne písať písmená, čísla a rôzne znaky. Na väčšine mojich tlačidiel nájdete vytlačené značky. Na širokom povrchu mám usporiadané rady označených tlačidiel.",
+            "Na väčšine mojich tlačidiel nájdete vytlačené značky. Na širokom povrchu mám usporiadané rady označených tlačidiel. Moje jednotlivé časti sa stláčajú samostatne vašimi prstami.",
+            "Na širokom povrchu mám usporiadané rady označených tlačidiel. Môžete na mne písať písmená, čísla a rôzne znaky. Pomáham odovzdávať text a príkazy elektronickému zariadeniu.",
+            "Moje jednotlivé časti sa stláčajú samostatne vašimi prstami. Môžete na mne písať písmená, čísla a rôzne znaky. Na väčšine mojich tlačidiel nájdete vytlačené značky."
+          ],
+          "en": [
+            "You can type letters, numbers, and symbols using me. Most of my buttons have their characters printed on them. Rows of labelled buttons are arranged across my surface.",
+            "Most of my buttons have their characters printed on them. Rows of labelled buttons are arranged across my surface. Your fingers press my individual parts one at a time.",
+            "Rows of labelled buttons are arranged across my surface. You can type letters, numbers, and symbols using me. I pass text and commands to an electronic device.",
+            "Your fingers press my individual parts one at a time. You can type letters, numbers, and symbols using me. Most of my buttons have their characters printed on them."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Myšlienka sa môže zmeniť na riadok bez atramentu. Pomáham odovzdávať text a príkazy elektronickému zariadeniu. Moje jednotlivé časti sa stláčajú samostatne vašimi prstami.",
+            "Pomáham odovzdávať text a príkazy elektronickému zariadeniu. Moje jednotlivé časti sa stláčajú samostatne vašimi prstami. Na širokom povrchu mám usporiadané rady označených tlačidiel.",
+            "Moje jednotlivé časti sa stláčajú samostatne vašimi prstami. Na širokom povrchu mám usporiadané rady označených tlačidiel. Môžete na mne písať písmená, čísla a rôzne znaky.",
+            "Môžete na mne písať písmená, čísla a rôzne znaky. Na väčšine mojich tlačidiel nájdete vytlačené značky. Na širokom povrchu mám usporiadané rady označených tlačidiel."
+          ],
+          "en": [
+            "A thought can become a line without any ink. I pass text and commands to an electronic device. Your fingers press my individual parts one at a time.",
+            "I pass text and commands to an electronic device. Your fingers press my individual parts one at a time. Rows of labelled buttons are arranged across my surface.",
+            "Your fingers press my individual parts one at a time. Rows of labelled buttons are arranged across my surface. You can type letters, numbers, and symbols using me.",
+            "You can type letters, numbers, and symbols using me. Most of my buttons have their characters printed on them. Rows of labelled buttons are arranged across my surface."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 66
+    },
+    {
+      "id": "laptop",
+      "visual_name": "laptop",
+      "names": {
+        "sk": "notebook",
+        "en": "laptop"
+      },
+      "answers": {
+        "sk": [
+          "notebook",
+          "prenosný počítač"
+        ],
+        "en": [
+          "laptop",
+          "notebook computer"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham pracovať s informáciami na rôznych miestach. Často ma prenášate zatvorený a pri používaní otvoríte. Moje dve hlavné časti sú spojené ohybným pántom.",
+          "Často ma prenášate zatvorený a pri používaní otvoríte. Moje dve hlavné časti sú spojené ohybným pántom. Spájam obrazovku a klávesnicu v jednom prenosnom zariadení.",
+          "Moje dve hlavné časti sú spojené ohybným pántom. Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pri práci môžem čerpať energiu zo zabudovanej batérie.",
+          "Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pri práci môžem čerpať energiu zo zabudovanej batérie. Pracovný priestor si so mnou môžete odniesť zo stola."
+        ],
+        "en": [
+          "I help you work with information in different places. People often carry me closed and open me to work. A hinge joins my two main sections together.",
+          "People often carry me closed and open me to work. A hinge joins my two main sections together. I combine a screen and typing keys in one portable device.",
+          "A hinge joins my two main sections together. I combine a screen and typing keys in one portable device. I can draw power from a built-in battery while working.",
+          "I combine a screen and typing keys in one portable device. I can draw power from a built-in battery while working. You can take a workspace away from its usual desk."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pri práci môžem čerpať energiu zo zabudovanej batérie. Moje dve hlavné časti sú spojené ohybným pántom.",
+            "Pri práci môžem čerpať energiu zo zabudovanej batérie. Moje dve hlavné časti sú spojené ohybným pántom. Často ma prenášate zatvorený a pri používaní otvoríte.",
+            "Moje dve hlavné časti sú spojené ohybným pántom. Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pomáham pracovať s informáciami na rôznych miestach.",
+            "Často ma prenášate zatvorený a pri používaní otvoríte. Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pri práci môžem čerpať energiu zo zabudovanej batérie."
+          ],
+          "en": [
+            "I combine a screen and typing keys in one portable device. I can draw power from a built-in battery while working. A hinge joins my two main sections together.",
+            "I can draw power from a built-in battery while working. A hinge joins my two main sections together. People often carry me closed and open me to work.",
+            "A hinge joins my two main sections together. I combine a screen and typing keys in one portable device. I help you work with information in different places.",
+            "People often carry me closed and open me to work. I combine a screen and typing keys in one portable device. I can draw power from a built-in battery while working."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Pracovný priestor si so mnou môžete odniesť zo stola. Pomáham pracovať s informáciami na rôznych miestach. Často ma prenášate zatvorený a pri používaní otvoríte.",
+            "Pomáham pracovať s informáciami na rôznych miestach. Často ma prenášate zatvorený a pri používaní otvoríte. Moje dve hlavné časti sú spojené ohybným pántom.",
+            "Často ma prenášate zatvorený a pri používaní otvoríte. Moje dve hlavné časti sú spojené ohybným pántom. Spájam obrazovku a klávesnicu v jednom prenosnom zariadení.",
+            "Spájam obrazovku a klávesnicu v jednom prenosnom zariadení. Pri práci môžem čerpať energiu zo zabudovanej batérie. Moje dve hlavné časti sú spojené ohybným pántom."
+          ],
+          "en": [
+            "You can take a workspace away from its usual desk. I help you work with information in different places. People often carry me closed and open me to work.",
+            "I help you work with information in different places. People often carry me closed and open me to work. A hinge joins my two main sections together.",
+            "People often carry me closed and open me to work. A hinge joins my two main sections together. I combine a screen and typing keys in one portable device.",
+            "I combine a screen and typing keys in one portable device. I can draw power from a built-in battery while working. A hinge joins my two main sections together."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 63
+    },
+    {
+      "id": "clock",
+      "visual_name": "clock",
+      "names": {
+        "sk": "hodiny",
+        "en": "clock"
+      },
+      "answers": {
+        "sk": [
+          "hodiny",
+          "budík"
+        ],
+        "en": [
+          "clock",
+          "alarm clock"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham ľuďom zosúladiť svoje plány počas celého dňa. Moja informácia sa mení, aj keď stojím na mieste. Môžem mať ciferník s ručičkami alebo číselný displej.",
+          "Moja informácia sa mení, aj keď stojím na mieste. Môžem mať ciferník s ručičkami alebo číselný displej. Ukazujem čas a niektoré verzie vedia aj zazvoniť.",
+          "Môžem mať ciferník s ručičkami alebo číselný displej. Ukazujem čas a niektoré verzie vedia aj zazvoniť. Často ma nájdete na stene alebo na stolíku.",
+          "Ukazujem čas a niektoré verzie vedia aj zazvoniť. Často ma nájdete na stene alebo na stolíku. Dokážem oznámiť postup niečoho, čo nemôžete chytiť do ruky."
+        ],
+        "en": [
+          "I help people coordinate their plans throughout the day. My information changes even when I remain in place. I may have a dial with hands or a numerical display.",
+          "My information changes even when I remain in place. I may have a dial with hands or a numerical display. I show the time and some versions can ring.",
+          "I may have a dial with hands or a numerical display. I show the time and some versions can ring. You often find me on a wall or a table.",
+          "I show the time and some versions can ring. You often find me on a wall or a table. I describe the progress of something you cannot hold."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Ukazujem čas a niektoré verzie vedia aj zazvoniť. Často ma nájdete na stene alebo na stolíku. Môžem mať ciferník s ručičkami alebo číselný displej.",
+            "Často ma nájdete na stene alebo na stolíku. Môžem mať ciferník s ručičkami alebo číselný displej. Moja informácia sa mení, aj keď stojím na mieste.",
+            "Môžem mať ciferník s ručičkami alebo číselný displej. Ukazujem čas a niektoré verzie vedia aj zazvoniť. Pomáham ľuďom zosúladiť svoje plány počas celého dňa.",
+            "Moja informácia sa mení, aj keď stojím na mieste. Ukazujem čas a niektoré verzie vedia aj zazvoniť. Často ma nájdete na stene alebo na stolíku."
+          ],
+          "en": [
+            "I show the time and some versions can ring. You often find me on a wall or a table. I may have a dial with hands or a numerical display.",
+            "You often find me on a wall or a table. I may have a dial with hands or a numerical display. My information changes even when I remain in place.",
+            "I may have a dial with hands or a numerical display. I show the time and some versions can ring. I help people coordinate their plans throughout the day.",
+            "My information changes even when I remain in place. I show the time and some versions can ring. You often find me on a wall or a table."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dokážem oznámiť postup niečoho, čo nemôžete chytiť do ruky. Pomáham ľuďom zosúladiť svoje plány počas celého dňa. Moja informácia sa mení, aj keď stojím na mieste.",
+            "Pomáham ľuďom zosúladiť svoje plány počas celého dňa. Moja informácia sa mení, aj keď stojím na mieste. Môžem mať ciferník s ručičkami alebo číselný displej.",
+            "Moja informácia sa mení, aj keď stojím na mieste. Môžem mať ciferník s ručičkami alebo číselný displej. Ukazujem čas a niektoré verzie vedia aj zazvoniť.",
+            "Ukazujem čas a niektoré verzie vedia aj zazvoniť. Často ma nájdete na stene alebo na stolíku. Môžem mať ciferník s ručičkami alebo číselný displej."
+          ],
+          "en": [
+            "I describe the progress of something you cannot hold. I help people coordinate their plans throughout the day. My information changes even when I remain in place.",
+            "I help people coordinate their plans throughout the day. My information changes even when I remain in place. I may have a dial with hands or a numerical display.",
+            "My information changes even when I remain in place. I may have a dial with hands or a numerical display. I show the time and some versions can ring.",
+            "I show the time and some versions can ring. You often find me on a wall or a table. I may have a dial with hands or a numerical display."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 74
+    },
+    {
+      "id": "toothbrush",
+      "visual_name": "toothbrush",
+      "names": {
+        "sk": "zubná kefka",
+        "en": "toothbrush"
+      },
+      "answers": {
+        "sk": [
+          "zubná kefka",
+          "kefka na zuby"
+        ],
+        "en": [
+          "toothbrush"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Patrím medzi predmety používané pri každodennej osobnej hygiene. Pri práci sa pohybujem po malej časti vášho tela. Na jednom konci rukoväti mám skupinu jemných štetín.",
+          "Pri práci sa pohybujem po malej časti vášho tela. Na jednom konci rukoväti mám skupinu jemných štetín. Používate ma s pastou na čistenie zubov.",
+          "Na jednom konci rukoväti mám skupinu jemných štetín. Používate ma s pastou na čistenie zubov. Po použití sa zvyčajne opláchnem čistou tečúcou vodou.",
+          "Používate ma s pastou na čistenie zubov. Po použití sa zvyčajne opláchnem čistou tečúcou vodou. Pravidelná malá práca so mnou pomáha chrániť váš úsmev."
+        ],
+        "en": [
+          "I belong among objects used for everyday personal hygiene. I work over a small area of your body. A group of fine bristles sits on one end of my handle.",
+          "I work over a small area of your body. A group of fine bristles sits on one end of my handle. You use me with paste to clean your teeth.",
+          "A group of fine bristles sits on one end of my handle. You use me with paste to clean your teeth. After use I am usually rinsed with clean running water.",
+          "You use me with paste to clean your teeth. After use I am usually rinsed with clean running water. A small regular task with me helps protect your smile."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Používate ma s pastou na čistenie zubov. Po použití sa zvyčajne opláchnem čistou tečúcou vodou. Na jednom konci rukoväti mám skupinu jemných štetín.",
+            "Po použití sa zvyčajne opláchnem čistou tečúcou vodou. Na jednom konci rukoväti mám skupinu jemných štetín. Pri práci sa pohybujem po malej časti vášho tela.",
+            "Na jednom konci rukoväti mám skupinu jemných štetín. Používate ma s pastou na čistenie zubov. Patrím medzi predmety používané pri každodennej osobnej hygiene.",
+            "Pri práci sa pohybujem po malej časti vášho tela. Používate ma s pastou na čistenie zubov. Po použití sa zvyčajne opláchnem čistou tečúcou vodou."
+          ],
+          "en": [
+            "You use me with paste to clean your teeth. After use I am usually rinsed with clean running water. A group of fine bristles sits on one end of my handle.",
+            "After use I am usually rinsed with clean running water. A group of fine bristles sits on one end of my handle. I work over a small area of your body.",
+            "A group of fine bristles sits on one end of my handle. You use me with paste to clean your teeth. I belong among objects used for everyday personal hygiene.",
+            "I work over a small area of your body. You use me with paste to clean your teeth. After use I am usually rinsed with clean running water."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Pravidelná malá práca so mnou pomáha chrániť váš úsmev. Patrím medzi predmety používané pri každodennej osobnej hygiene. Pri práci sa pohybujem po malej časti vášho tela.",
+            "Patrím medzi predmety používané pri každodennej osobnej hygiene. Pri práci sa pohybujem po malej časti vášho tela. Na jednom konci rukoväti mám skupinu jemných štetín.",
+            "Pri práci sa pohybujem po malej časti vášho tela. Na jednom konci rukoväti mám skupinu jemných štetín. Používate ma s pastou na čistenie zubov.",
+            "Používate ma s pastou na čistenie zubov. Po použití sa zvyčajne opláchnem čistou tečúcou vodou. Na jednom konci rukoväti mám skupinu jemných štetín."
+          ],
+          "en": [
+            "A small regular task with me helps protect your smile. I belong among objects used for everyday personal hygiene. I work over a small area of your body.",
+            "I belong among objects used for everyday personal hygiene. I work over a small area of your body. A group of fine bristles sits on one end of my handle.",
+            "I work over a small area of your body. A group of fine bristles sits on one end of my handle. You use me with paste to clean your teeth.",
+            "You use me with paste to clean your teeth. After use I am usually rinsed with clean running water. A group of fine bristles sits on one end of my handle."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 79
+    },
+    {
+      "id": "apple",
+      "visual_name": "apple",
+      "names": {
+        "sk": "jablko",
+        "en": "apple"
+      },
+      "answers": {
+        "sk": [
+          "jablko"
+        ],
+        "en": [
+          "apple"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Môžete ma nájsť medzi potravinami pripravenými na desiatu. Pochádzam zo stromu a vo vnútri ukrývam semienka. Mám šupku, ktorá môže mať rôzne farby.",
+          "Pochádzam zo stromu a vo vnútri ukrývam semienka. Mám šupku, ktorá môže mať rôzne farby. Po zahryznutí býva moja dužina pevná a chrumkavá.",
+          "Mám šupku, ktorá môže mať rôzne farby. Po zahryznutí býva moja dužina pevná a chrumkavá. V mojom strede nájdete jadrovník s malými semenami.",
+          "Po zahryznutí býva moja dužina pevná a chrumkavá. V mojom strede nájdete jadrovník s malými semenami. To, čo ma chráni zvonka, sa často konzumuje so mnou."
+        ],
+        "en": [
+          "You may find me among foods packed for a snack. I grow on a tree and contain seeds inside. My skin can come in several different colours.",
+          "I grow on a tree and contain seeds inside. My skin can come in several different colours. When bitten my flesh is often firm and crunchy.",
+          "My skin can come in several different colours. When bitten my flesh is often firm and crunchy. A core containing small seeds lies near my centre.",
+          "When bitten my flesh is often firm and crunchy. A core containing small seeds lies near my centre. What protects me outside is often eaten with me."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Po zahryznutí býva moja dužina pevná a chrumkavá. V mojom strede nájdete jadrovník s malými semenami. Mám šupku, ktorá môže mať rôzne farby.",
+            "V mojom strede nájdete jadrovník s malými semenami. Mám šupku, ktorá môže mať rôzne farby. Pochádzam zo stromu a vo vnútri ukrývam semienka.",
+            "Mám šupku, ktorá môže mať rôzne farby. Po zahryznutí býva moja dužina pevná a chrumkavá. Môžete ma nájsť medzi potravinami pripravenými na desiatu.",
+            "Pochádzam zo stromu a vo vnútri ukrývam semienka. Po zahryznutí býva moja dužina pevná a chrumkavá. V mojom strede nájdete jadrovník s malými semenami."
+          ],
+          "en": [
+            "When bitten my flesh is often firm and crunchy. A core containing small seeds lies near my centre. My skin can come in several different colours.",
+            "A core containing small seeds lies near my centre. My skin can come in several different colours. I grow on a tree and contain seeds inside.",
+            "My skin can come in several different colours. When bitten my flesh is often firm and crunchy. You may find me among foods packed for a snack.",
+            "I grow on a tree and contain seeds inside. When bitten my flesh is often firm and crunchy. A core containing small seeds lies near my centre."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "To, čo ma chráni zvonka, sa často konzumuje so mnou. Môžete ma nájsť medzi potravinami pripravenými na desiatu. Pochádzam zo stromu a vo vnútri ukrývam semienka.",
+            "Môžete ma nájsť medzi potravinami pripravenými na desiatu. Pochádzam zo stromu a vo vnútri ukrývam semienka. Mám šupku, ktorá môže mať rôzne farby.",
+            "Pochádzam zo stromu a vo vnútri ukrývam semienka. Mám šupku, ktorá môže mať rôzne farby. Po zahryznutí býva moja dužina pevná a chrumkavá.",
+            "Po zahryznutí býva moja dužina pevná a chrumkavá. V mojom strede nájdete jadrovník s malými semenami. Mám šupku, ktorá môže mať rôzne farby."
+          ],
+          "en": [
+            "What protects me outside is often eaten with me. You may find me among foods packed for a snack. I grow on a tree and contain seeds inside.",
+            "You may find me among foods packed for a snack. I grow on a tree and contain seeds inside. My skin can come in several different colours.",
+            "I grow on a tree and contain seeds inside. My skin can come in several different colours. When bitten my flesh is often firm and crunchy.",
+            "When bitten my flesh is often firm and crunchy. A core containing small seeds lies near my centre. My skin can come in several different colours."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 47
+    },
+    {
+      "id": "banana",
+      "visual_name": "banana",
+      "names": {
+        "sk": "banán",
+        "en": "banana"
+      },
+      "answers": {
+        "sk": [
+          "banán"
+        ],
+        "en": [
+          "banana"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Často sa prenášam ako rýchla desiata na cestu. Moja jedlá časť je chránená vonkajším obalom. Zvyčajne som podlhovastý a mám mierne zakrivený tvar.",
+          "Moja jedlá časť je chránená vonkajším obalom. Zvyčajne som podlhovastý a mám mierne zakrivený tvar. Pred jedením zo mňa ľudia sťahujú hrubšiu šupku.",
+          "Zvyčajne som podlhovastý a mám mierne zakrivený tvar. Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Po dozretí býva môj obal žltý a dužina mäkká.",
+          "Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Po dozretí býva môj obal žltý a dužina mäkká. Dostanete sa ku mne rozdelením obalu na dlhé pásy."
+        ],
+        "en": [
+          "I am often carried as a quick snack for a journey. An outer covering protects my edible part. I usually have a long and slightly curved shape.",
+          "An outer covering protects my edible part. I usually have a long and slightly curved shape. People pull away my thick peel before eating me.",
+          "I usually have a long and slightly curved shape. People pull away my thick peel before eating me. When ripe my covering is often yellow and flesh soft.",
+          "People pull away my thick peel before eating me. When ripe my covering is often yellow and flesh soft. You reach my inside by opening the covering in strips."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Po dozretí býva môj obal žltý a dužina mäkká. Zvyčajne som podlhovastý a mám mierne zakrivený tvar.",
+            "Po dozretí býva môj obal žltý a dužina mäkká. Zvyčajne som podlhovastý a mám mierne zakrivený tvar. Moja jedlá časť je chránená vonkajším obalom.",
+            "Zvyčajne som podlhovastý a mám mierne zakrivený tvar. Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Často sa prenášam ako rýchla desiata na cestu.",
+            "Moja jedlá časť je chránená vonkajším obalom. Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Po dozretí býva môj obal žltý a dužina mäkká."
+          ],
+          "en": [
+            "People pull away my thick peel before eating me. When ripe my covering is often yellow and flesh soft. I usually have a long and slightly curved shape.",
+            "When ripe my covering is often yellow and flesh soft. I usually have a long and slightly curved shape. An outer covering protects my edible part.",
+            "I usually have a long and slightly curved shape. People pull away my thick peel before eating me. I am often carried as a quick snack for a journey.",
+            "An outer covering protects my edible part. People pull away my thick peel before eating me. When ripe my covering is often yellow and flesh soft."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dostanete sa ku mne rozdelením obalu na dlhé pásy. Často sa prenášam ako rýchla desiata na cestu. Moja jedlá časť je chránená vonkajším obalom.",
+            "Často sa prenášam ako rýchla desiata na cestu. Moja jedlá časť je chránená vonkajším obalom. Zvyčajne som podlhovastý a mám mierne zakrivený tvar.",
+            "Moja jedlá časť je chránená vonkajším obalom. Zvyčajne som podlhovastý a mám mierne zakrivený tvar. Pred jedením zo mňa ľudia sťahujú hrubšiu šupku.",
+            "Pred jedením zo mňa ľudia sťahujú hrubšiu šupku. Po dozretí býva môj obal žltý a dužina mäkká. Zvyčajne som podlhovastý a mám mierne zakrivený tvar."
+          ],
+          "en": [
+            "You reach my inside by opening the covering in strips. I am often carried as a quick snack for a journey. An outer covering protects my edible part.",
+            "I am often carried as a quick snack for a journey. An outer covering protects my edible part. I usually have a long and slightly curved shape.",
+            "An outer covering protects my edible part. I usually have a long and slightly curved shape. People pull away my thick peel before eating me.",
+            "People pull away my thick peel before eating me. When ripe my covering is often yellow and flesh soft. I usually have a long and slightly curved shape."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 46
+    },
+    {
+      "id": "orange",
+      "visual_name": "orange fruit",
+      "names": {
+        "sk": "pomaranč",
+        "en": "orange"
+      },
+      "answers": {
+        "sk": [
+          "pomaranč"
+        ],
+        "en": [
+          "orange"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Patrím medzi jedlé plody, ktoré rastú na stromoch. Môj obal pomáha chrániť šťavnaté časti vo vnútri. Mám približne guľatý tvar a výraznú citrusovú vôňu.",
+          "Môj obal pomáha chrániť šťavnaté časti vo vnútri. Mám približne guľatý tvar a výraznú citrusovú vôňu. Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky.",
+          "Mám približne guľatý tvar a výraznú citrusovú vôňu. Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Z mojej dužiny sa často vytláča sladkokyslá šťava.",
+          "Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Z mojej dužiny sa často vytláča sladkokyslá šťava. Viacero malých oddelených častí sa ukrýva pod jedným obalom."
+        ],
+        "en": [
+          "I am an edible fruit that grows on trees. My covering protects the juicy sections hidden inside. I have a roughly round shape and a citrus smell.",
+          "My covering protects the juicy sections hidden inside. I have a roughly round shape and a citrus smell. After peeling me you can separate me into segments.",
+          "I have a roughly round shape and a citrus smell. After peeling me you can separate me into segments. People often squeeze sweet and sour juice from my flesh.",
+          "After peeling me you can separate me into segments. People often squeeze sweet and sour juice from my flesh. Several separate pieces are hidden under a single covering."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Z mojej dužiny sa často vytláča sladkokyslá šťava. Mám približne guľatý tvar a výraznú citrusovú vôňu.",
+            "Z mojej dužiny sa často vytláča sladkokyslá šťava. Mám približne guľatý tvar a výraznú citrusovú vôňu. Môj obal pomáha chrániť šťavnaté časti vo vnútri.",
+            "Mám približne guľatý tvar a výraznú citrusovú vôňu. Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Patrím medzi jedlé plody, ktoré rastú na stromoch.",
+            "Môj obal pomáha chrániť šťavnaté časti vo vnútri. Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Z mojej dužiny sa často vytláča sladkokyslá šťava."
+          ],
+          "en": [
+            "After peeling me you can separate me into segments. People often squeeze sweet and sour juice from my flesh. I have a roughly round shape and a citrus smell.",
+            "People often squeeze sweet and sour juice from my flesh. I have a roughly round shape and a citrus smell. My covering protects the juicy sections hidden inside.",
+            "I have a roughly round shape and a citrus smell. After peeling me you can separate me into segments. I am an edible fruit that grows on trees.",
+            "My covering protects the juicy sections hidden inside. After peeling me you can separate me into segments. People often squeeze sweet and sour juice from my flesh."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Viacero malých oddelených častí sa ukrýva pod jedným obalom. Patrím medzi jedlé plody, ktoré rastú na stromoch. Môj obal pomáha chrániť šťavnaté časti vo vnútri.",
+            "Patrím medzi jedlé plody, ktoré rastú na stromoch. Môj obal pomáha chrániť šťavnaté časti vo vnútri. Mám približne guľatý tvar a výraznú citrusovú vôňu.",
+            "Môj obal pomáha chrániť šťavnaté časti vo vnútri. Mám približne guľatý tvar a výraznú citrusovú vôňu. Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky.",
+            "Po olúpaní ma môžete rozdeliť na jednotlivé mesiačiky. Z mojej dužiny sa často vytláča sladkokyslá šťava. Mám približne guľatý tvar a výraznú citrusovú vôňu."
+          ],
+          "en": [
+            "Several separate pieces are hidden under a single covering. I am an edible fruit that grows on trees. My covering protects the juicy sections hidden inside.",
+            "I am an edible fruit that grows on trees. My covering protects the juicy sections hidden inside. I have a roughly round shape and a citrus smell.",
+            "My covering protects the juicy sections hidden inside. I have a roughly round shape and a citrus smell. After peeling me you can separate me into segments.",
+            "After peeling me you can separate me into segments. People often squeeze sweet and sour juice from my flesh. I have a roughly round shape and a citrus smell."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 49
+    },
+    {
+      "id": "backpack",
+      "visual_name": "backpack",
+      "names": {
+        "sk": "batoh",
+        "en": "backpack"
+      },
+      "answers": {
+        "sk": [
+          "batoh",
+          "ruksak"
+        ],
+        "en": [
+          "backpack",
+          "rucksack"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pomáham prenášať potrebné veci medzi rôznymi miestami. Vnútri poskytujem priestor a často aj menšie priehradky. Na nosenie mávam dva popruhy určené na ramená.",
+          "Vnútri poskytujem priestor a často aj menšie priehradky. Na nosenie mávam dva popruhy určené na ramená. Môžete ma niesť na chrbte do školy alebo na výlet.",
+          "Na nosenie mávam dva popruhy určené na ramená. Môžete ma niesť na chrbte do školy alebo na výlet. Môj obsah sa často uzatvára pomocou zipsu.",
+          "Môžete ma niesť na chrbte do školy alebo na výlet. Môj obsah sa často uzatvára pomocou zipsu. Dokážem niesť náklad a pritom vám nechať voľné obe ruky."
+        ],
+        "en": [
+          "I help carry useful things between different places. Inside I provide space and often smaller compartments. I usually have two straps intended for your shoulders.",
+          "Inside I provide space and often smaller compartments. I usually have two straps intended for your shoulders. You can carry me on your back to school or on trips.",
+          "I usually have two straps intended for your shoulders. You can carry me on your back to school or on trips. My contents are often secured by closing a zip.",
+          "You can carry me on your back to school or on trips. My contents are often secured by closing a zip. I can carry a load while leaving both hands free."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Môžete ma niesť na chrbte do školy alebo na výlet. Môj obsah sa často uzatvára pomocou zipsu. Na nosenie mávam dva popruhy určené na ramená.",
+            "Môj obsah sa často uzatvára pomocou zipsu. Na nosenie mávam dva popruhy určené na ramená. Vnútri poskytujem priestor a často aj menšie priehradky.",
+            "Na nosenie mávam dva popruhy určené na ramená. Môžete ma niesť na chrbte do školy alebo na výlet. Pomáham prenášať potrebné veci medzi rôznymi miestami.",
+            "Vnútri poskytujem priestor a často aj menšie priehradky. Môžete ma niesť na chrbte do školy alebo na výlet. Môj obsah sa často uzatvára pomocou zipsu."
+          ],
+          "en": [
+            "You can carry me on your back to school or on trips. My contents are often secured by closing a zip. I usually have two straps intended for your shoulders.",
+            "My contents are often secured by closing a zip. I usually have two straps intended for your shoulders. Inside I provide space and often smaller compartments.",
+            "I usually have two straps intended for your shoulders. You can carry me on your back to school or on trips. I help carry useful things between different places.",
+            "Inside I provide space and often smaller compartments. You can carry me on your back to school or on trips. My contents are often secured by closing a zip."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "Dokážem niesť náklad a pritom vám nechať voľné obe ruky. Pomáham prenášať potrebné veci medzi rôznymi miestami. Vnútri poskytujem priestor a často aj menšie priehradky.",
+            "Pomáham prenášať potrebné veci medzi rôznymi miestami. Vnútri poskytujem priestor a často aj menšie priehradky. Na nosenie mávam dva popruhy určené na ramená.",
+            "Vnútri poskytujem priestor a často aj menšie priehradky. Na nosenie mávam dva popruhy určené na ramená. Môžete ma niesť na chrbte do školy alebo na výlet.",
+            "Môžete ma niesť na chrbte do školy alebo na výlet. Môj obsah sa často uzatvára pomocou zipsu. Na nosenie mávam dva popruhy určené na ramená."
+          ],
+          "en": [
+            "I can carry a load while leaving both hands free. I help carry useful things between different places. Inside I provide space and often smaller compartments.",
+            "I help carry useful things between different places. Inside I provide space and often smaller compartments. I usually have two straps intended for your shoulders.",
+            "Inside I provide space and often smaller compartments. I usually have two straps intended for your shoulders. You can carry me on your back to school or on trips.",
+            "You can carry me on your back to school or on trips. My contents are often secured by closing a zip. I usually have two straps intended for your shoulders."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": 24
+    },
+    {
+      "id": "glasses",
+      "visual_name": "glasses",
+      "names": {
+        "sk": "okuliare",
+        "en": "glasses"
+      },
+      "answers": {
+        "sk": [
+          "okuliare",
+          "slnečné okuliare"
+        ],
+        "en": [
+          "glasses",
+          "spectacles",
+          "sunglasses"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Používam sa v blízkosti tváre namiesto na pracovnom stole. Moje časti musia zostať správne umiestnené pred očami. Dve priehľadné alebo tónované plochy drží spoločný rám.",
+          "Moje časti musia zostať správne umiestnené pred očami. Dve priehľadné alebo tónované plochy drží spoločný rám. Niektoré verzie pomáhajú videniu a iné chránia pred svetlom.",
+          "Dve priehľadné alebo tónované plochy drží spoločný rám. Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Bočné časti sa opierajú o oblasť pri ušiach.",
+          "Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Bočné časti sa opierajú o oblasť pri ušiach. To, cez čo sa pozeráte, môže zmeniť váš pohľad."
+        ],
+        "en": [
+          "I am used close to the face rather than on a desk. My parts must stay correctly positioned before the eyes. One frame holds two transparent or tinted surfaces.",
+          "My parts must stay correctly positioned before the eyes. One frame holds two transparent or tinted surfaces. Some versions help vision while others protect against light.",
+          "One frame holds two transparent or tinted surfaces. Some versions help vision while others protect against light. Side pieces rest around the area near the ears.",
+          "Some versions help vision while others protect against light. Side pieces rest around the area near the ears. What you look through can change how you see."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Bočné časti sa opierajú o oblasť pri ušiach. Dve priehľadné alebo tónované plochy drží spoločný rám.",
+            "Bočné časti sa opierajú o oblasť pri ušiach. Dve priehľadné alebo tónované plochy drží spoločný rám. Moje časti musia zostať správne umiestnené pred očami.",
+            "Dve priehľadné alebo tónované plochy drží spoločný rám. Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Používam sa v blízkosti tváre namiesto na pracovnom stole.",
+            "Moje časti musia zostať správne umiestnené pred očami. Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Bočné časti sa opierajú o oblasť pri ušiach."
+          ],
+          "en": [
+            "Some versions help vision while others protect against light. Side pieces rest around the area near the ears. One frame holds two transparent or tinted surfaces.",
+            "Side pieces rest around the area near the ears. One frame holds two transparent or tinted surfaces. My parts must stay correctly positioned before the eyes.",
+            "One frame holds two transparent or tinted surfaces. Some versions help vision while others protect against light. I am used close to the face rather than on a desk.",
+            "My parts must stay correctly positioned before the eyes. Some versions help vision while others protect against light. Side pieces rest around the area near the ears."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "To, cez čo sa pozeráte, môže zmeniť váš pohľad. Používam sa v blízkosti tváre namiesto na pracovnom stole. Moje časti musia zostať správne umiestnené pred očami.",
+            "Používam sa v blízkosti tváre namiesto na pracovnom stole. Moje časti musia zostať správne umiestnené pred očami. Dve priehľadné alebo tónované plochy drží spoločný rám.",
+            "Moje časti musia zostať správne umiestnené pred očami. Dve priehľadné alebo tónované plochy drží spoločný rám. Niektoré verzie pomáhajú videniu a iné chránia pred svetlom.",
+            "Niektoré verzie pomáhajú videniu a iné chránia pred svetlom. Bočné časti sa opierajú o oblasť pri ušiach. Dve priehľadné alebo tónované plochy drží spoločný rám."
+          ],
+          "en": [
+            "What you look through can change how you see. I am used close to the face rather than on a desk. My parts must stay correctly positioned before the eyes.",
+            "I am used close to the face rather than on a desk. My parts must stay correctly positioned before the eyes. One frame holds two transparent or tinted surfaces.",
+            "My parts must stay correctly positioned before the eyes. One frame holds two transparent or tinted surfaces. Some versions help vision while others protect against light.",
+            "Some versions help vision while others protect against light. Side pieces rest around the area near the ears. One frame holds two transparent or tinted surfaces."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": null
+    },
+    {
+      "id": "wallet",
+      "visual_name": "wallet",
+      "names": {
+        "sk": "peňaženka",
+        "en": "wallet"
+      },
+      "answers": {
+        "sk": [
+          "peňaženka"
+        ],
+        "en": [
+          "wallet",
+          "purse"
+        ]
+      },
+      "hints": {
+        "sk": [
+          "Pri odchode z domu ma ľudia často berú so sebou. Pomáham udržať malé dôležité veci usporiadané pohromade. Bývam malá a môžem mať priehradky rôznych veľkostí.",
+          "Pomáham udržať malé dôležité veci usporiadané pohromade. Bývam malá a môžem mať priehradky rôznych veľkostí. Často vo mne nosíte peniaze alebo platobné karty.",
+          "Bývam malá a môžem mať priehradky rôznych veľkostí. Často vo mne nosíte peniaze alebo platobné karty. Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške.",
+          "Často vo mne nosíte peniaze alebo platobné karty. Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške. To, čo nosím, môže byť hodnotnejšie než môj vlastný materiál."
+        ],
+        "en": [
+          "People often take me along when leaving home. I keep several small important things together and organised. I am small and may have compartments of different sizes.",
+          "I keep several small important things together and organised. I am small and may have compartments of different sizes. You often carry money or payment cards inside me.",
+          "I am small and may have compartments of different sizes. You often carry money or payment cards inside me. My size usually lets me fit in a pocket or bag.",
+          "You often carry money or payment cards inside me. My size usually lets me fit in a pocket or bag. My contents can be worth more than my own material."
+        ]
+      },
+      "difficulty_hints": {
+        "easy": {
+          "sk": [
+            "Často vo mne nosíte peniaze alebo platobné karty. Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške. Bývam malá a môžem mať priehradky rôznych veľkostí.",
+            "Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške. Bývam malá a môžem mať priehradky rôznych veľkostí. Pomáham udržať malé dôležité veci usporiadané pohromade.",
+            "Bývam malá a môžem mať priehradky rôznych veľkostí. Často vo mne nosíte peniaze alebo platobné karty. Pri odchode z domu ma ľudia často berú so sebou.",
+            "Pomáham udržať malé dôležité veci usporiadané pohromade. Často vo mne nosíte peniaze alebo platobné karty. Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške."
+          ],
+          "en": [
+            "You often carry money or payment cards inside me. My size usually lets me fit in a pocket or bag. I am small and may have compartments of different sizes.",
+            "My size usually lets me fit in a pocket or bag. I am small and may have compartments of different sizes. I keep several small important things together and organised.",
+            "I am small and may have compartments of different sizes. You often carry money or payment cards inside me. People often take me along when leaving home.",
+            "I keep several small important things together and organised. You often carry money or payment cards inside me. My size usually lets me fit in a pocket or bag."
+          ]
+        },
+        "hard": {
+          "sk": [
+            "To, čo nosím, môže byť hodnotnejšie než môj vlastný materiál. Pri odchode z domu ma ľudia často berú so sebou. Pomáham udržať malé dôležité veci usporiadané pohromade.",
+            "Pri odchode z domu ma ľudia často berú so sebou. Pomáham udržať malé dôležité veci usporiadané pohromade. Bývam malá a môžem mať priehradky rôznych veľkostí.",
+            "Pomáham udržať malé dôležité veci usporiadané pohromade. Bývam malá a môžem mať priehradky rôznych veľkostí. Často vo mne nosíte peniaze alebo platobné karty.",
+            "Často vo mne nosíte peniaze alebo platobné karty. Moje rozmery zvyčajne umožňujú prenášanie vo vrecku alebo taške. Bývam malá a môžem mať priehradky rôznych veľkostí."
+          ],
+          "en": [
+            "My contents can be worth more than my own material. People often take me along when leaving home. I keep several small important things together and organised.",
+            "People often take me along when leaving home. I keep several small important things together and organised. I am small and may have compartments of different sizes.",
+            "I keep several small important things together and organised. I am small and may have compartments of different sizes. You often carry money or payment cards inside me.",
+            "You often carry money or payment cards inside me. My size usually lets me fit in a pocket or bag. I am small and may have compartments of different sizes."
+          ]
+        }
+      },
+      "recognition_status": "experimental",
+      "coco_id": null
+    }
+  ]
+}

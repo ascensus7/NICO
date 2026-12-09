@@ -1,0 +1,13 @@
+{"event":"start","time":0,"note":"Synthetic game-logic example; not camera measurements"}
+{"event":"prediction","time":0.1,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":1,"timestamp":0.1,"similarity":0.3}}
+{"event":"prediction","time":0.2,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":2,"timestamp":0.2,"similarity":0.3}}
+{"event":"prediction","time":0.3,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":3,"timestamp":0.3,"similarity":0.3}}
+{"event":"prediction","time":0.4,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":4,"timestamp":0.4,"similarity":0.3}}
+{"event":"prediction","time":0.5,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":5,"timestamp":0.5,"similarity":0.3}}
+{"event":"prediction","time":0.6,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":6,"timestamp":0.6,"similarity":0.3}}
+{"event":"prediction","time":0.7,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":7,"timestamp":0.7,"similarity":0.3}}
+{"event":"prediction","time":0.8,"prediction":{"class_id":"mug","score":0.95,"margin":0.8,"frame_id":8,"timestamp":0.8,"similarity":0.3}}
+{"event":"answer","text":"telefón","time":1}
+{"event":"answer","text":"repeat","time":2}
+{"event":"answer","text":"je to hrnček","time":3}
+

@@ -1,0 +1,38 @@
+{
+  "language": "sk",
+  "camera": 0,
+  "width": 640,
+  "height": 480,
+  "roi_fraction": 0.7,
+  "backend": "clip",
+  "difficulty": "normal",
+  "detector_directory": "../assets/grounding-dino-tiny",
+  "detection_threshold": 0.3,
+  "text_threshold": 0.25,
+  "verify_detections": true,
+  "verification_thresholds": {
+    "similarity": 0.2,
+    "negative_margin": 0.015,
+    "alternative_margin": 0.03
+  },
+  "snapshot_max_age": 120.0,
+  "clip_directory": "../assets/clip",
+  "checkpoint": "../artifacts/model_state.pt",
+  "observe_timeout": 10.0,
+  "answer_timeout": 30.0,
+  "speech_timeout": 60.0,
+  "quality": {
+    "min_blur_variance": 20.0,
+    "min_brightness": 20.0,
+    "max_brightness": 235.0
+  },
+  "gate": {
+    "window": 8,
+    "votes": 6,
+    "min_score": 0.8,
+    "min_margin": 0.2,
+    "max_frame_age": 0.8,
+    "max_gap": 1.0,
+    "min_similarity": 0.22
+  }
+}

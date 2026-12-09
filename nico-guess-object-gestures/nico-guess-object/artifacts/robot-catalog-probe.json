@@ -1,0 +1,1059 @@
+{
+  "scope": "Small diagnostic selection; positive examples are not deployment accuracy",
+  "cases": [
+    {
+      "name": "000000000009.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "bowl",
+        "orange"
+      ],
+      "matched": [
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "raw-1-8248",
+          "class_id": "bowl",
+          "score": 0.7784090638160706,
+          "box": [
+            0,
+            190,
+            637,
+            474
+          ]
+        },
+        {
+          "id": "raw-1-8166",
+          "class_id": "bowl",
+          "score": 0.6167917847633362,
+          "box": [
+            1,
+            8,
+            433,
+            393
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000064.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "clock"
+      ],
+      "matched": [
+        "clock"
+      ],
+      "detections": [
+        {
+          "id": "raw-2-8048",
+          "class_id": "clock",
+          "score": 0.8923254609107971,
+          "box": [
+            113,
+            44,
+            261,
+            194
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000078.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "clock"
+      ],
+      "matched": [
+        "clock"
+      ],
+      "detections": [
+        {
+          "id": "raw-3-8074",
+          "class_id": "clock",
+          "score": 0.720962405204773,
+          "box": [
+            358,
+            0,
+            576,
+            229
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000092.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "fork"
+      ],
+      "matched": [
+        "fork"
+      ],
+      "detections": [
+        {
+          "id": "raw-4-8235",
+          "class_id": "fork",
+          "score": 0.9678996801376343,
+          "box": [
+            418,
+            117,
+            588,
+            423
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000110.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "fork",
+        "mug"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "000000000127.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "mug",
+        "spoon",
+        "book"
+      ],
+      "matched": [
+        "mug",
+        "spoon",
+        "book"
+      ],
+      "detections": [
+        {
+          "id": "raw-6-7181",
+          "class_id": "book",
+          "score": 0.3914943337440491,
+          "box": [
+            257,
+            193,
+            383,
+            272
+          ]
+        },
+        {
+          "id": "raw-6-8213",
+          "class_id": "mug",
+          "score": 0.896192193031311,
+          "box": [
+            381,
+            223,
+            560,
+            347
+          ]
+        },
+        {
+          "id": "raw-6-7465",
+          "class_id": "spoon",
+          "score": 0.31707924604415894,
+          "box": [
+            346,
+            275,
+            433,
+            359
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000142.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "bottle",
+        "banana"
+      ],
+      "matched": [
+        "bottle",
+        "banana"
+      ],
+      "detections": [
+        {
+          "id": "raw-7-8311",
+          "class_id": "banana",
+          "score": 0.5435232520103455,
+          "box": [
+            79,
+            372,
+            436,
+            640
+          ]
+        },
+        {
+          "id": "raw-7-8151",
+          "class_id": "bottle",
+          "score": 0.8533980846405029,
+          "box": [
+            257,
+            85,
+            421,
+            335
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000165.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "scissors"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "000000000196.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "spoon",
+        "bowl",
+        "fork"
+      ],
+      "matched": [
+        "spoon",
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "raw-9-7435",
+          "class_id": "spoon",
+          "score": 0.4546537697315216,
+          "box": [
+            532,
+            249,
+            607,
+            374
+          ]
+        },
+        {
+          "id": "raw-9-7195",
+          "class_id": "spoon",
+          "score": 0.4157496690750122,
+          "box": [
+            520,
+            214,
+            617,
+            255
+          ]
+        },
+        {
+          "id": "raw-9-7390",
+          "class_id": "bowl",
+          "score": 0.904278576374054,
+          "box": [
+            424,
+            236,
+            570,
+            348
+          ]
+        },
+        {
+          "id": "raw-9-8298",
+          "class_id": "bowl",
+          "score": 0.8640695810317993,
+          "box": [
+            514,
+            316,
+            640,
+            454
+          ]
+        },
+        {
+          "id": "raw-9-8313",
+          "class_id": "bowl",
+          "score": 0.857719361782074,
+          "box": [
+            362,
+            336,
+            525,
+            476
+          ]
+        },
+        {
+          "id": "raw-9-6785",
+          "class_id": "bowl",
+          "score": 0.7852775454521179,
+          "box": [
+            360,
+            49,
+            454,
+            108
+          ]
+        },
+        {
+          "id": "raw-9-8209",
+          "class_id": "bowl",
+          "score": 0.6568360328674316,
+          "box": [
+            232,
+            197,
+            404,
+            287
+          ]
+        },
+        {
+          "id": "raw-9-6819",
+          "class_id": "bowl",
+          "score": 0.6104487180709839,
+          "box": [
+            233,
+            45,
+            406,
+            121
+          ]
+        },
+        {
+          "id": "raw-9-7065",
+          "class_id": "bowl",
+          "score": 0.5819113254547119,
+          "box": [
+            330,
+            153,
+            470,
+            224
+          ]
+        },
+        {
+          "id": "raw-9-6924",
+          "class_id": "bowl",
+          "score": 0.5768059492111206,
+          "box": [
+            35,
+            110,
+            148,
+            173
+          ]
+        },
+        {
+          "id": "raw-9-7042",
+          "class_id": "bowl",
+          "score": 0.5749327540397644,
+          "box": [
+            0,
+            146,
+            73,
+            219
+          ]
+        },
+        {
+          "id": "raw-9-8307",
+          "class_id": "bowl",
+          "score": 0.46534550189971924,
+          "box": [
+            35,
+            229,
+            400,
+            479
+          ]
+        },
+        {
+          "id": "raw-9-6986",
+          "class_id": "bowl",
+          "score": 0.31457632780075073,
+          "box": [
+            339,
+            113,
+            496,
+            177
+          ]
+        },
+        {
+          "id": "raw-9-7191",
+          "class_id": "bowl",
+          "score": 0.3025878667831421,
+          "box": [
+            463,
+            186,
+            566,
+            249
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000208.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "toothbrush"
+      ],
+      "matched": [
+        "toothbrush"
+      ],
+      "detections": [
+        {
+          "id": "raw-10-8144",
+          "class_id": "toothbrush",
+          "score": 0.31800782680511475,
+          "box": [
+            56,
+            122,
+            218,
+            201
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000283.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "bottle"
+      ],
+      "matched": [
+        "bottle"
+      ],
+      "detections": [
+        {
+          "id": "raw-11-8107",
+          "class_id": "bottle",
+          "score": 0.699507474899292,
+          "box": [
+            67,
+            36,
+            150,
+            352
+          ]
+        },
+        {
+          "id": "raw-11-8226",
+          "class_id": "bottle",
+          "score": 0.3078276216983795,
+          "box": [
+            67,
+            81,
+            153,
+            621
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000328.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "phone",
+        "book",
+        "backpack"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "000000000332.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "mug",
+        "bowl",
+        "fork"
+      ],
+      "matched": [
+        "mug",
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "raw-13-8074",
+          "class_id": "mug",
+          "score": 0.3783738613128662,
+          "box": [
+            393,
+            2,
+            547,
+            89
+          ]
+        },
+        {
+          "id": "raw-13-8194",
+          "class_id": "bowl",
+          "score": 0.6977370381355286,
+          "box": [
+            15,
+            39,
+            640,
+            477
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000387.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "laptop",
+        "phone"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "000000000389.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "backpack"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "000000000443.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "remote"
+      ],
+      "matched": [
+        "remote"
+      ],
+      "detections": [
+        {
+          "id": "raw-16-8218",
+          "class_id": "remote",
+          "score": 0.9558188915252686,
+          "box": [
+            499,
+            198,
+            640,
+            349
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000562.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "toothbrush",
+        "mug"
+      ],
+      "matched": [
+        "toothbrush",
+        "mug"
+      ],
+      "detections": [
+        {
+          "id": "raw-17-8211",
+          "class_id": "mug",
+          "score": 0.5560137629508972,
+          "box": [
+            72,
+            106,
+            378,
+            607
+          ]
+        },
+        {
+          "id": "raw-17-8110",
+          "class_id": "toothbrush",
+          "score": 0.784928560256958,
+          "box": [
+            186,
+            63,
+            271,
+            275
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000584.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "spoon",
+        "bowl"
+      ],
+      "matched": [
+        "spoon",
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "raw-18-8085",
+          "class_id": "spoon",
+          "score": 0.5221415162086487,
+          "box": [
+            1,
+            1,
+            326,
+            76
+          ]
+        },
+        {
+          "id": "raw-18-8188",
+          "class_id": "bowl",
+          "score": 0.6730000972747803,
+          "box": [
+            3,
+            4,
+            639,
+            421
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000599.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "remote"
+      ],
+      "matched": [
+        "remote"
+      ],
+      "detections": [
+        {
+          "id": "raw-19-7313",
+          "class_id": "remote",
+          "score": 0.8801647424697876,
+          "box": [
+            439,
+            195,
+            615,
+            285
+          ]
+        },
+        {
+          "id": "raw-19-7191",
+          "class_id": "remote",
+          "score": 0.6980897188186646,
+          "box": [
+            396,
+            167,
+            587,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000605.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "mug",
+        "spoon"
+      ],
+      "matched": [
+        "mug",
+        "spoon"
+      ],
+      "detections": [
+        {
+          "id": "raw-20-8171",
+          "class_id": "mug",
+          "score": 0.8849780559539795,
+          "box": [
+            292,
+            123,
+            516,
+            299
+          ]
+        },
+        {
+          "id": "raw-20-8115",
+          "class_id": "mug",
+          "score": 0.8384026885032654,
+          "box": [
+            410,
+            32,
+            553,
+            173
+          ]
+        },
+        {
+          "id": "raw-20-7218",
+          "class_id": "spoon",
+          "score": 0.6645670533180237,
+          "box": [
+            258,
+            164,
+            320,
+            304
+          ]
+        },
+        {
+          "id": "raw-20-8065",
+          "class_id": "bowl",
+          "score": 0.38335856795310974,
+          "box": [
+            44,
+            2,
+            235,
+            83
+          ]
+        }
+      ]
+    },
+    {
+      "name": "000000000643.jpg",
+      "scope": "full COCO128 image, annotated box overlap",
+      "expected": [
+        "bottle",
+        "book",
+        "bowl",
+        "mouse"
+      ],
+      "matched": [
+        "bottle",
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "raw-21-1868",
+          "class_id": "bowl",
+          "score": 0.47142642736434937,
+          "box": [
+            154,
+            72,
+            193,
+            97
+          ]
+        },
+        {
+          "id": "raw-21-8283",
+          "class_id": "bottle",
+          "score": 0.7429196834564209,
+          "box": [
+            67,
+            256,
+            114,
+            367
+          ]
+        }
+      ]
+    },
+    {
+      "name": "extended:000000000328.jpg",
+      "scope": "full COCO128 image, class-presence recheck; previous box evidence separate",
+      "expected": [
+        "backpack"
+      ],
+      "matched": [
+        "backpack"
+      ],
+      "detections": [
+        {
+          "id": "22:1",
+          "class_id": "book",
+          "score": 0.387827068567276,
+          "box": [
+            246,
+            219,
+            332,
+            262
+          ]
+        },
+        {
+          "id": "22:2",
+          "class_id": "backpack",
+          "score": 0.3608681857585907,
+          "box": [
+            18,
+            158,
+            135,
+            246
+          ]
+        },
+        {
+          "id": "22:4",
+          "class_id": "pen",
+          "score": 0.3190690875053406,
+          "box": [
+            449,
+            238,
+            457,
+            283
+          ]
+        }
+      ]
+    },
+    {
+      "name": "extended:000000000387.jpg",
+      "scope": "full COCO128 image, class-presence recheck; previous box evidence separate",
+      "expected": [
+        "laptop"
+      ],
+      "matched": [
+        "laptop"
+      ],
+      "detections": [
+        {
+          "id": "23:1",
+          "class_id": "phone",
+          "score": 0.31862860918045044,
+          "box": [
+            149,
+            51,
+            629,
+            369
+          ]
+        },
+        {
+          "id": "23:0",
+          "class_id": "laptop",
+          "score": 0.4182297885417938,
+          "box": [
+            81,
+            85,
+            617,
+            457
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons:apple",
+      "scope": "real Wikimedia photo; class presence only",
+      "expected": [
+        "apple"
+      ],
+      "matched": [
+        "apple"
+      ],
+      "detections": [
+        {
+          "id": "24:0",
+          "class_id": "apple",
+          "score": 0.6878339052200317,
+          "box": [
+            498,
+            198,
+            864,
+            578
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons:wallet",
+      "scope": "real Wikimedia photo; class presence only",
+      "expected": [
+        "wallet"
+      ],
+      "matched": [
+        "wallet"
+      ],
+      "detections": [
+        {
+          "id": "25:0",
+          "class_id": "wallet",
+          "score": 0.6366219520568848,
+          "box": [
+            79,
+            169,
+            890,
+            1174
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons:glasses",
+      "scope": "real Wikimedia photo; class presence only",
+      "expected": [
+        "glasses"
+      ],
+      "matched": [
+        "glasses"
+      ],
+      "detections": [
+        {
+          "id": "26:0",
+          "class_id": "glasses",
+          "score": 0.8265973329544067,
+          "box": [
+            383,
+            307,
+            577,
+            384
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons:pen",
+      "scope": "real Wikimedia photo; class presence only",
+      "expected": [
+        "pen"
+      ],
+      "matched": [
+        "pen"
+      ],
+      "detections": [
+        {
+          "id": "27:1",
+          "class_id": "pen",
+          "score": 0.516382098197937,
+          "box": [
+            58,
+            189,
+            895,
+            449
+          ]
+        }
+      ]
+    },
+    {
+      "name": "commons:keyboard",
+      "scope": "real Wikimedia photo; class presence only",
+      "expected": [
+        "keyboard"
+      ],
+      "matched": [
+        "keyboard"
+      ],
+      "detections": [
+        {
+          "id": "28:0",
+          "class_id": "keyboard",
+          "score": 0.6236913204193115,
+          "box": [
+            1,
+            1,
+            959,
+            418
+          ]
+        }
+      ]
+    },
+    {
+      "name": "crop:000000000387",
+      "scope": "annotated real-photo crop with context",
+      "expected": [
+        "phone"
+      ],
+      "matched": [
+        "phone"
+      ],
+      "detections": [
+        {
+          "id": "29:1",
+          "class_id": "remote",
+          "score": 0.39094096422195435,
+          "box": [
+            54,
+            19,
+            100,
+            117
+          ]
+        },
+        {
+          "id": "29:0",
+          "class_id": "phone",
+          "score": 0.4104700982570648,
+          "box": [
+            55,
+            20,
+            264,
+            122
+          ]
+        }
+      ]
+    },
+    {
+      "name": "crop:000000000368",
+      "scope": "annotated real-photo crop with context",
+      "expected": [
+        "ball"
+      ],
+      "matched": [
+        "ball"
+      ],
+      "detections": [
+        {
+          "id": "30:0",
+          "class_id": "ball",
+          "score": 0.4104700982570648,
+          "box": [
+            12,
+            13,
+            61,
+            62
+          ]
+        }
+      ]
+    },
+    {
+      "name": "crop:000000000165",
+      "scope": "annotated real-photo crop with context",
+      "expected": [
+        "scissors"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "crop:000000000643",
+      "scope": "annotated real-photo crop with context",
+      "expected": [
+        "mouse"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "crop:000000000009",
+      "scope": "annotated real-photo crop with context",
+      "expected": [
+        "orange"
+      ],
+      "matched": [],
+      "detections": []
+    },
+    {
+      "name": "manual:000000000092.jpg",
+      "scope": "full photo; plate presence visually checked",
+      "expected": [
+        "plate"
+      ],
+      "matched": [
+        "plate"
+      ],
+      "detections": [
+        {
+          "id": "34:0",
+          "class_id": "fork",
+          "score": 0.8154629468917847,
+          "box": [
+            417,
+            123,
+            585,
+            426
+          ]
+        },
+        {
+          "id": "34:1",
+          "class_id": "plate",
+          "score": 0.7253699898719788,
+          "box": [
+            3,
+            54,
+            640,
+            426
+          ]
+        }
+      ]
+    },
+    {
+      "name": "THRISS:ball.jpg",
+      "scope": "real THRISS photo",
+      "expected": [
+        "ball"
+      ],
+      "matched": [],
+      "detections": []
+    }
+  ],
+  "controls": {
+    "two_real_photo_copies_ball_count": 2,
+    "blank_detections": 0,
+    "scope": "Explicit synthetic composition/blank controls, not a live multi-object camera test"
+  },
+  "positive_classes": 20,
+  "complete": true
+}

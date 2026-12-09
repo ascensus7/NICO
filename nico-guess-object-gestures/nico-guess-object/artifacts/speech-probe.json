@@ -1,0 +1,22 @@
+{
+  "executable": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\outputs\\nico-guess-object\\assets\\speech\\eSpeak NG\\espeak-ng.exe",
+  "utterances": [
+    {
+      "language": "sk",
+      "seconds": 37.32800000000043,
+      "completed_without_error": true
+    },
+    {
+      "language": "en",
+      "seconds": 10.608999999999469,
+      "completed_without_error": true
+    }
+  ],
+  "human_intelligibility_assessed": false,
+  "cancellation": {
+    "real_subprocess": true,
+    "seconds": 0.20300000000042928,
+    "returncode": 1,
+    "stale_callback_suppressed": true
+  }
+}

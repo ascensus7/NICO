@@ -1,0 +1,1065 @@
+{
+  "scope": "COCO128 image smoke only; annotations and at most two selected views per category, not deployment accuracy.",
+  "source": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+  "images": [
+    {
+      "image": "000000000009.jpg",
+      "seconds": 10.79699999999957,
+      "annotated_classes": [
+        "bowl",
+        "orange"
+      ],
+      "matched_classes": [
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "1:2",
+          "class_id": "bowl",
+          "score": 0.4025900959968567,
+          "box": [
+            0,
+            191,
+            612,
+            480
+          ]
+        },
+        {
+          "id": "1:0",
+          "class_id": "bowl",
+          "score": 0.500082790851593,
+          "box": [
+            309,
+            0,
+            630,
+            241
+          ]
+        },
+        {
+          "id": "1:1",
+          "class_id": "bowl",
+          "score": 0.4308253824710846,
+          "box": [
+            0,
+            12,
+            433,
+            377
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000064.jpg",
+      "seconds": 10.453999999999724,
+      "annotated_classes": [
+        "clock"
+      ],
+      "matched_classes": [
+        "clock"
+      ],
+      "detections": [
+        {
+          "id": "2:0",
+          "class_id": "clock",
+          "score": 0.5347412824630737,
+          "box": [
+            105,
+            33,
+            295,
+            225
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000078.jpg",
+      "seconds": 6.890000000000327,
+      "annotated_classes": [
+        "clock"
+      ],
+      "matched_classes": [],
+      "detections": [
+        {
+          "id": "3:0",
+          "class_id": "clock",
+          "score": 0.5460515022277832,
+          "box": [
+            274,
+            0,
+            610,
+            612
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000092.jpg",
+      "seconds": 9.734999999999673,
+      "annotated_classes": [
+        "fork"
+      ],
+      "matched_classes": [
+        "fork"
+      ],
+      "detections": [
+        {
+          "id": "4:0",
+          "class_id": "fork",
+          "score": 0.8154629468917847,
+          "box": [
+            417,
+            123,
+            585,
+            426
+          ]
+        },
+        {
+          "id": "4:1",
+          "class_id": "plate",
+          "score": 0.7253699898719788,
+          "box": [
+            3,
+            54,
+            640,
+            426
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000110.jpg",
+      "seconds": 9.45300000000043,
+      "annotated_classes": [
+        "fork",
+        "mug"
+      ],
+      "matched_classes": [],
+      "detections": [
+        {
+          "id": "5:5",
+          "class_id": "spoon",
+          "score": 0.4187028110027313,
+          "box": [
+            0,
+            413,
+            99,
+            480
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000127.jpg",
+      "seconds": 9.625,
+      "annotated_classes": [
+        "book",
+        "mug",
+        "spoon"
+      ],
+      "matched_classes": [
+        "book",
+        "mug",
+        "spoon"
+      ],
+      "detections": [
+        {
+          "id": "6:2",
+          "class_id": "mug",
+          "score": 0.6957889199256897,
+          "box": [
+            383,
+            222,
+            566,
+            345
+          ]
+        },
+        {
+          "id": "6:4",
+          "class_id": "spoon",
+          "score": 0.6111957430839539,
+          "box": [
+            347,
+            274,
+            429,
+            360
+          ]
+        },
+        {
+          "id": "6:6",
+          "class_id": "book",
+          "score": 0.44642072916030884,
+          "box": [
+            258,
+            194,
+            385,
+            270
+          ]
+        },
+        {
+          "id": "6:3",
+          "class_id": "bottle",
+          "score": 0.6725543141365051,
+          "box": [
+            83,
+            95,
+            142,
+            175
+          ]
+        },
+        {
+          "id": "6:1",
+          "class_id": "plate",
+          "score": 0.792036235332489,
+          "box": [
+            350,
+            283,
+            570,
+            379
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000142.jpg",
+      "seconds": 9.875,
+      "annotated_classes": [
+        "banana",
+        "bottle"
+      ],
+      "matched_classes": [
+        "banana",
+        "bottle"
+      ],
+      "detections": [
+        {
+          "id": "7:3",
+          "class_id": "banana",
+          "score": 0.4666711986064911,
+          "box": [
+            151,
+            488,
+            253,
+            569
+          ]
+        },
+        {
+          "id": "7:10",
+          "class_id": "banana",
+          "score": 0.379789799451828,
+          "box": [
+            106,
+            389,
+            161,
+            472
+          ]
+        },
+        {
+          "id": "7:5",
+          "class_id": "banana",
+          "score": 0.44088074564933777,
+          "box": [
+            112,
+            451,
+            211,
+            515
+          ]
+        },
+        {
+          "id": "7:2",
+          "class_id": "banana",
+          "score": 0.4777536988258362,
+          "box": [
+            267,
+            474,
+            377,
+            553
+          ]
+        },
+        {
+          "id": "7:13",
+          "class_id": "banana",
+          "score": 0.3079541325569153,
+          "box": [
+            106,
+            377,
+            377,
+            568
+          ]
+        },
+        {
+          "id": "7:9",
+          "class_id": "bottle",
+          "score": 0.3816359341144562,
+          "box": [
+            70,
+            0,
+            271,
+            376
+          ]
+        },
+        {
+          "id": "7:0",
+          "class_id": "plate",
+          "score": 0.7860840559005737,
+          "box": [
+            0,
+            336,
+            480,
+            640
+          ]
+        },
+        {
+          "id": "7:1",
+          "class_id": "bottle",
+          "score": 0.5671338438987732,
+          "box": [
+            258,
+            86,
+            418,
+            335
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000165.jpg",
+      "seconds": 8.765999999999622,
+      "annotated_classes": [
+        "scissors"
+      ],
+      "matched_classes": [],
+      "detections": []
+    },
+    {
+      "image": "000000000196.jpg",
+      "seconds": 11.359000000000378,
+      "annotated_classes": [
+        "bowl",
+        "fork",
+        "spoon"
+      ],
+      "matched_classes": [
+        "bowl",
+        "spoon"
+      ],
+      "detections": [
+        {
+          "id": "9:13",
+          "class_id": "spoon",
+          "score": 0.45167988538742065,
+          "box": [
+            249,
+            197,
+            383,
+            251
+          ]
+        },
+        {
+          "id": "9:0",
+          "class_id": "plate",
+          "score": 0.6431469321250916,
+          "box": [
+            463,
+            186,
+            640,
+            273
+          ]
+        },
+        {
+          "id": "9:3",
+          "class_id": "bowl",
+          "score": 0.6253483891487122,
+          "box": [
+            423,
+            237,
+            569,
+            348
+          ]
+        },
+        {
+          "id": "9:6",
+          "class_id": "bowl",
+          "score": 0.5788499712944031,
+          "box": [
+            273,
+            59,
+            406,
+            119
+          ]
+        },
+        {
+          "id": "9:15",
+          "class_id": "spoon",
+          "score": 0.4264076352119446,
+          "box": [
+            457,
+            119,
+            508,
+            152
+          ]
+        },
+        {
+          "id": "9:1",
+          "class_id": "plate",
+          "score": 0.6396629810333252,
+          "box": [
+            0,
+            295,
+            54,
+            432
+          ]
+        },
+        {
+          "id": "9:7",
+          "class_id": "plate",
+          "score": 0.5693502426147461,
+          "box": [
+            494,
+            132,
+            635,
+            199
+          ]
+        },
+        {
+          "id": "9:2",
+          "class_id": "plate",
+          "score": 0.6390900015830994,
+          "box": [
+            0,
+            187,
+            174,
+            281
+          ]
+        },
+        {
+          "id": "9:18",
+          "class_id": "plate",
+          "score": 0.38050997257232666,
+          "box": [
+            232,
+            195,
+            405,
+            288
+          ]
+        },
+        {
+          "id": "9:16",
+          "class_id": "spoon",
+          "score": 0.42636245489120483,
+          "box": [
+            529,
+            250,
+            608,
+            375
+          ]
+        },
+        {
+          "id": "9:14",
+          "class_id": "plate",
+          "score": 0.44579052925109863,
+          "box": [
+            34,
+            228,
+            400,
+            480
+          ]
+        },
+        {
+          "id": "9:4",
+          "class_id": "bowl",
+          "score": 0.6143541932106018,
+          "box": [
+            362,
+            335,
+            527,
+            480
+          ]
+        },
+        {
+          "id": "9:17",
+          "class_id": "bowl",
+          "score": 0.4213675856590271,
+          "box": [
+            192,
+            73,
+            281,
+            100
+          ]
+        },
+        {
+          "id": "9:9",
+          "class_id": "plate",
+          "score": 0.5251969695091248,
+          "box": [
+            339,
+            114,
+            495,
+            176
+          ]
+        },
+        {
+          "id": "9:5",
+          "class_id": "bowl",
+          "score": 0.5867570042610168,
+          "box": [
+            514,
+            316,
+            640,
+            453
+          ]
+        },
+        {
+          "id": "9:11",
+          "class_id": "bowl",
+          "score": 0.4650905728340149,
+          "box": [
+            331,
+            154,
+            470,
+            225
+          ]
+        },
+        {
+          "id": "9:10",
+          "class_id": "bowl",
+          "score": 0.5223255157470703,
+          "box": [
+            360,
+            49,
+            453,
+            110
+          ]
+        },
+        {
+          "id": "9:8",
+          "class_id": "plate",
+          "score": 0.5307259559631348,
+          "box": [
+            434,
+            96,
+            545,
+            139
+          ]
+        },
+        {
+          "id": "9:21",
+          "class_id": "spoon",
+          "score": 0.356429785490036,
+          "box": [
+            249,
+            196,
+            460,
+            251
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000208.jpg",
+      "seconds": 9.561999999999898,
+      "annotated_classes": [
+        "toothbrush"
+      ],
+      "matched_classes": [
+        "toothbrush"
+      ],
+      "detections": [
+        {
+          "id": "10:0",
+          "class_id": "toothbrush",
+          "score": 0.39858686923980713,
+          "box": [
+            54,
+            120,
+            218,
+            202
+          ]
+        },
+        {
+          "id": "10:1",
+          "class_id": "bottle",
+          "score": 0.38715365529060364,
+          "box": [
+            498,
+            57,
+            594,
+            289
+          ]
+        },
+        {
+          "id": "10:4",
+          "class_id": "plate",
+          "score": 0.35124489665031433,
+          "box": [
+            0,
+            151,
+            348,
+            303
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000283.jpg",
+      "seconds": 9.469000000000051,
+      "annotated_classes": [
+        "bottle"
+      ],
+      "matched_classes": [
+        "bottle"
+      ],
+      "detections": [
+        {
+          "id": "11:1",
+          "class_id": "bottle",
+          "score": 0.5848057270050049,
+          "box": [
+            68,
+            348,
+            150,
+            615
+          ]
+        },
+        {
+          "id": "11:2",
+          "class_id": "mug",
+          "score": 0.30988842248916626,
+          "box": [
+            161,
+            367,
+            245,
+            543
+          ]
+        },
+        {
+          "id": "11:0",
+          "class_id": "bottle",
+          "score": 0.7748828530311584,
+          "box": [
+            65,
+            35,
+            152,
+            356
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000328.jpg",
+      "seconds": 8.625,
+      "annotated_classes": [
+        "backpack",
+        "book",
+        "phone"
+      ],
+      "matched_classes": [
+        "backpack",
+        "book"
+      ],
+      "detections": [
+        {
+          "id": "12:1",
+          "class_id": "book",
+          "score": 0.387827068567276,
+          "box": [
+            246,
+            219,
+            332,
+            262
+          ]
+        },
+        {
+          "id": "12:2",
+          "class_id": "backpack",
+          "score": 0.3608681857585907,
+          "box": [
+            18,
+            158,
+            135,
+            246
+          ]
+        },
+        {
+          "id": "12:4",
+          "class_id": "pen",
+          "score": 0.3190690875053406,
+          "box": [
+            449,
+            238,
+            457,
+            283
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000332.jpg",
+      "seconds": 8.530999999999949,
+      "annotated_classes": [
+        "bowl",
+        "fork",
+        "mug"
+      ],
+      "matched_classes": [
+        "mug"
+      ],
+      "detections": [
+        {
+          "id": "13:5",
+          "class_id": "spoon",
+          "score": 0.43565836548805237,
+          "box": [
+            93,
+            15,
+            156,
+            73
+          ]
+        },
+        {
+          "id": "13:3",
+          "class_id": "mug",
+          "score": 0.5691814422607422,
+          "box": [
+            392,
+            0,
+            514,
+            68
+          ]
+        },
+        {
+          "id": "13:1",
+          "class_id": "plate",
+          "score": 0.6405856013298035,
+          "box": [
+            2,
+            36,
+            639,
+            480
+          ]
+        },
+        {
+          "id": "13:2",
+          "class_id": "plate",
+          "score": 0.5880601406097412,
+          "box": [
+            61,
+            1,
+            312,
+            109
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000387.jpg",
+      "seconds": 8.280999999999949,
+      "annotated_classes": [
+        "laptop",
+        "phone"
+      ],
+      "matched_classes": [
+        "laptop"
+      ],
+      "detections": [
+        {
+          "id": "14:1",
+          "class_id": "phone",
+          "score": 0.31862860918045044,
+          "box": [
+            149,
+            51,
+            629,
+            369
+          ]
+        },
+        {
+          "id": "14:0",
+          "class_id": "laptop",
+          "score": 0.4182297885417938,
+          "box": [
+            81,
+            85,
+            617,
+            457
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000389.jpg",
+      "seconds": 8.265000000000327,
+      "annotated_classes": [
+        "backpack"
+      ],
+      "matched_classes": [],
+      "detections": []
+    },
+    {
+      "image": "000000000443.jpg",
+      "seconds": 8.641000000000531,
+      "annotated_classes": [
+        "remote"
+      ],
+      "matched_classes": [
+        "remote"
+      ],
+      "detections": [
+        {
+          "id": "16:0",
+          "class_id": "remote",
+          "score": 0.6344512104988098,
+          "box": [
+            500,
+            196,
+            640,
+            348
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000562.jpg",
+      "seconds": 9.844000000000051,
+      "annotated_classes": [
+        "mug",
+        "toothbrush"
+      ],
+      "matched_classes": [
+        "toothbrush"
+      ],
+      "detections": [
+        {
+          "id": "17:1",
+          "class_id": "toothbrush",
+          "score": 0.31927070021629333,
+          "box": [
+            63,
+            61,
+            270,
+            438
+          ]
+        },
+        {
+          "id": "17:2",
+          "class_id": "toothbrush",
+          "score": 0.3029322922229767,
+          "box": [
+            185,
+            61,
+            269,
+            175
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000584.jpg",
+      "seconds": 9.733999999999469,
+      "annotated_classes": [
+        "bowl",
+        "spoon"
+      ],
+      "matched_classes": [
+        "spoon"
+      ],
+      "detections": [
+        {
+          "id": "18:5",
+          "class_id": "spoon",
+          "score": 0.33054372668266296,
+          "box": [
+            430,
+            0,
+            640,
+            75
+          ]
+        },
+        {
+          "id": "18:2",
+          "class_id": "spoon",
+          "score": 0.4207419455051422,
+          "box": [
+            2,
+            0,
+            342,
+            68
+          ]
+        },
+        {
+          "id": "18:0",
+          "class_id": "plate",
+          "score": 0.4325680434703827,
+          "box": [
+            1,
+            13,
+            639,
+            426
+          ]
+        },
+        {
+          "id": "18:4",
+          "class_id": "orange",
+          "score": 0.3309834897518158,
+          "box": [
+            447,
+            257,
+            527,
+            332
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000599.jpg",
+      "seconds": 9.82800000000043,
+      "annotated_classes": [
+        "remote"
+      ],
+      "matched_classes": [
+        "remote"
+      ],
+      "detections": [
+        {
+          "id": "19:0",
+          "class_id": "remote",
+          "score": 0.4302693009376526,
+          "box": [
+            439,
+            201,
+            615,
+            284
+          ]
+        },
+        {
+          "id": "19:1",
+          "class_id": "remote",
+          "score": 0.408671110868454,
+          "box": [
+            398,
+            166,
+            587,
+            224
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000605.jpg",
+      "seconds": 9.655999999999949,
+      "annotated_classes": [
+        "mug",
+        "spoon"
+      ],
+      "matched_classes": [
+        "mug",
+        "spoon"
+      ],
+      "detections": [
+        {
+          "id": "20:5",
+          "class_id": "mug",
+          "score": 0.4955902397632599,
+          "box": [
+            411,
+            32,
+            553,
+            172
+          ]
+        },
+        {
+          "id": "20:3",
+          "class_id": "plate",
+          "score": 0.6877872347831726,
+          "box": [
+            45,
+            0,
+            234,
+            87
+          ]
+        },
+        {
+          "id": "20:4",
+          "class_id": "spoon",
+          "score": 0.5874939560890198,
+          "box": [
+            258,
+            121,
+            328,
+            303
+          ]
+        },
+        {
+          "id": "20:1",
+          "class_id": "mug",
+          "score": 0.7724247574806213,
+          "box": [
+            295,
+            122,
+            514,
+            300
+          ]
+        },
+        {
+          "id": "20:2",
+          "class_id": "plate",
+          "score": 0.6922390460968018,
+          "box": [
+            0,
+            126,
+            182,
+            350
+          ]
+        }
+      ]
+    },
+    {
+      "image": "000000000643.jpg",
+      "seconds": 8.094000000000051,
+      "annotated_classes": [
+        "book",
+        "bottle",
+        "bowl",
+        "mouse"
+      ],
+      "matched_classes": [
+        "bottle",
+        "bowl"
+      ],
+      "detections": [
+        {
+          "id": "21:0",
+          "class_id": "bottle",
+          "score": 0.6756840944290161,
+          "box": [
+            67,
+            251,
+            113,
+            366
+          ]
+        },
+        {
+          "id": "21:1",
+          "class_id": "bowl",
+          "score": 0.5547409057617188,
+          "box": [
+            417,
+            160,
+            458,
+            178
+          ]
+        },
+        {
+          "id": "21:2",
+          "class_id": "bowl",
+          "score": 0.4794066250324249,
+          "box": [
+            154,
+            72,
+            193,
+            94
+          ]
+        }
+      ]
+    }
+  ]
+}

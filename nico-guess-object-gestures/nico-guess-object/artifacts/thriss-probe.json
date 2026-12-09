@@ -1,0 +1,19 @@
+{
+  "thriss_root": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\outputs\\THRISS",
+  "agentspace_real_module": true,
+  "round_scoped_commands": true,
+  "urdf_kinematics_ready_success_stop": true,
+  "simulator_secondary_windows": 0,
+  "sdk_installed": false,
+  "motor_instance_created": false,
+  "physical_nico_tested": false,
+  "speech_executable": "C:\\Users\\Gridline\\Documents\\Codex\\2026-10-07\\new-chat\\outputs\\nico-guess-object\\assets\\speech\\eSpeak NG\\espeak-ng.exe",
+  "commit": "9ee70e9ee7a83507bc32c7bea6b65222ad412495",
+  "camera_shape_bgr": [
+    480,
+    640,
+    3
+  ],
+  "explicit_camera_frames": 3,
+  "camera_process_released": true
+}

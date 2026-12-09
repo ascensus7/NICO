@@ -1,0 +1,133 @@
+{
+  "scope": "Real photo, eSpeak-generated ASR files, scripted shortened study waits; no physical NICO/microphone",
+  "image": "..\\..\\work\\coco128\\coco128\\images\\train2017\\000000000127.jpg",
+  "detections": [
+    {
+      "id": "live-0-1",
+      "class_id": "book",
+      "score": 0.3914943337440491,
+      "box": [
+        257,
+        193,
+        383,
+        272
+      ]
+    },
+    {
+      "id": "live-0-2",
+      "class_id": "mug",
+      "score": 0.896192193031311,
+      "box": [
+        381,
+        223,
+        560,
+        347
+      ]
+    },
+    {
+      "id": "live-0-3",
+      "class_id": "spoon",
+      "score": 0.31707924604415894,
+      "box": [
+        346,
+        275,
+        433,
+        359
+      ]
+    }
+  ],
+  "voice": [
+    {
+      "language": "en",
+      "synthesized": "Nico, let's play.",
+      "recognized": "NICO, let's play."
+    },
+    {
+      "language": "en",
+      "synthesized": "It is a spoon.",
+      "recognized": "It's in a spoon."
+    },
+    {
+      "language": "sk",
+      "synthesized": "Je to hrn\u010dek.",
+      "recognized": "Je to fan\u010dek."
+    },
+    {
+      "language": "sk",
+      "synthesized": "hrn\u010dek.",
+      "recognized": "Hrn\u010dek."
+    },
+    {
+      "language": "en",
+      "synthesized": "It is a book.",
+      "recognized": "It's in a book."
+    },
+    {
+      "language": "sk",
+      "synthesized": "Je to hrn\u010dek.",
+      "recognized": "Je to fan\u010dek."
+    },
+    {
+      "language": "sk",
+      "synthesized": "hrn\u010dek.",
+      "recognized": "Hrn\u010dek."
+    },
+    {
+      "language": "en",
+      "synthesized": "It is a spoon.",
+      "recognized": "It's in a spoon."
+    }
+  ],
+  "score": 750,
+  "rounds": [
+    {
+      "round_id": "5b6d316408f54d76addd8c1396586bd0",
+      "object_id": "spoon",
+      "instance_id": "live-0-3",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "5d7261d3d830415c8d7f208d3d9b6669",
+      "object_id": "mug",
+      "instance_id": "live-0-2",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "4fbe91d368b84e77bab546eedda315f2",
+      "object_id": "book",
+      "instance_id": "live-0-1",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "e0a88bf6450a478393b4abc51f49e87a",
+      "object_id": "mug",
+      "instance_id": "live-0-2",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "c1be7b0a1b064e9698a5b2b3f3f6d36f",
+      "object_id": "spoon",
+      "instance_id": "live-0-3",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    }
+  ],
+  "passed": true,
+  "one_window": true,
+  "physical_nico_tested": false,
+  "microphone_tested": false
+}

@@ -1,0 +1,116 @@
+{
+  "scope": "Real-photo inference plus scripted UI play; separate from physical camera testing",
+  "image": "..\\..\\work\\coco128\\coco128\\images\\train2017\\000000000127.jpg",
+  "detections": [
+    {
+      "id": "900:2",
+      "class_id": "mug",
+      "score": 0.6957889199256897,
+      "box": [
+        383,
+        222,
+        566,
+        345
+      ]
+    },
+    {
+      "id": "900:4",
+      "class_id": "spoon",
+      "score": 0.6111957430839539,
+      "box": [
+        347,
+        274,
+        429,
+        360
+      ]
+    },
+    {
+      "id": "900:6",
+      "class_id": "book",
+      "score": 0.44642072916030884,
+      "box": [
+        258,
+        194,
+        385,
+        270
+      ]
+    },
+    {
+      "id": "900:3",
+      "class_id": "bottle",
+      "score": 0.6725543141365051,
+      "box": [
+        83,
+        95,
+        142,
+        175
+      ]
+    },
+    {
+      "id": "900:1",
+      "class_id": "plate",
+      "score": 0.792036235332489,
+      "box": [
+        350,
+        283,
+        570,
+        379
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "round_id": "f8d79c2ef65e4454b579babae8ee4e1f",
+      "object_id": "mug",
+      "instance_id": "900:2",
+      "won": true,
+      "points": 95,
+      "wrong": 1,
+      "extra_hints": 1
+    },
+    {
+      "round_id": "724750686fcb44b58ca79741ab28dddb",
+      "object_id": "plate",
+      "instance_id": "900:1",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "660b3208fb664338bebad19eb08d1f44",
+      "object_id": "book",
+      "instance_id": "900:6",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "ed8e5562df1649ba8c934c84f486f548",
+      "object_id": "bottle",
+      "instance_id": "900:3",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    },
+    {
+      "round_id": "894d1b2107254f0ea9f038f4c06af25d",
+      "object_id": "spoon",
+      "instance_id": "900:4",
+      "won": true,
+      "points": 150,
+      "wrong": 0,
+      "extra_hints": 0
+    }
+  ],
+  "score": 695,
+  "languages": [
+    "sk",
+    "en"
+  ],
+  "urdf_simulation": true,
+  "physical_nico": false,
+  "audio": false
+}

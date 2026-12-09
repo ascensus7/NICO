@@ -1,0 +1,40 @@
+[
+  {
+    "image": "sample.jpg",
+    "scope": "lemon plus valid glasses",
+    "allowed_known_classes": [
+      "glasses"
+    ],
+    "accepted": [
+      {
+        "id": "800:0",
+        "class_id": "glasses",
+        "score": 0.8568005561828613,
+        "box": [
+          94,
+          261,
+          286,
+          336
+        ]
+      }
+    ],
+    "unexpected_detections": [],
+    "passed": true
+  },
+  {
+    "image": "000000000071.jpg",
+    "scope": "vehicle-only annotated scene",
+    "allowed_known_classes": [],
+    "accepted": [],
+    "unexpected_detections": [],
+    "passed": true
+  },
+  {
+    "image": "000000000073.jpg",
+    "scope": "vehicle-only annotated scene",
+    "allowed_known_classes": [],
+    "accepted": [],
+    "unexpected_detections": [],
+    "passed": true
+  }
+]

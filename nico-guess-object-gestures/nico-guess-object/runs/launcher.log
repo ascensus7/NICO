@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "C:\Users\farka\Downloads\nico-guess-object-gestures\nico-guess-object\tools\desktop_launch.py", line 18, in main
+    return application()
+           ^^^^^^^^^^^^^
+  File "C:\Users\farka\Downloads\nico-guess-object-gestures\nico-guess-object\src\nico_game\app.py", line 85, in main
+    window = tk.Tk()
+             ^^^^^^^
+  File "C:\Users\farka\Downloads\nico-guess-object-gestures\nico-guess-object\.runtime\python\Lib\tkinter\__init__.py", line 2345, in __init__
+    self.tk = _tkinter.create(screenName, baseName, className, interactive, wantobjects, useTk, sync, use)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: Can't find a usable init.tcl in the following directories: 
+    {C:\Users\farka\Downloads\nico-guess-object-gestures\nico-guess-object\.runtime\python\tcl\tcl8.6}
+
+
+
+This probably means that Tcl wasn't installed properly.
+
+{"kind": "observe", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "", "action_id": ""}
+{"kind": "message", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "Uk\u00e1\u017e predmet kamere. Hr\u00e1\u010d sa zatia\u013e nepozer\u00e1.", "action_id": ""}
+{"kind": "speak", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "Na stole \u010dasto sprev\u00e1dzam kr\u00e1tku prest\u00e1vku po\u010das d\u0148a. Obsah si ku mne \u013eudia prines\u00fa zvonka. B\u00fdvam otvoren\u00fd hore a m\u00e1vam bo\u010dn\u00e9 u\u0161ko. \u010co je to?", "action_id": "1a9ad3992aeb4f658765961fe21ffc37"}
+{"kind": "speak", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "Nie celkom. Sk\u00fas \u010fal\u0161iu n\u00e1povedu. Obsah si ku mne \u013eudia prines\u00fa zvonka. B\u00fdvam otvoren\u00fd hore a m\u00e1vam bo\u010dn\u00e9 u\u0161ko. D\u00e1 sa zo m\u0148a pi\u0165 \u010daj alebo k\u00e1va. \u010co je to?", "action_id": "032f8bb8fb6e470bb02c2ed49cec2544"}
+{"kind": "speak", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "Obsah si ku mne \u013eudia prines\u00fa zvonka. B\u00fdvam otvoren\u00fd hore a m\u00e1vam bo\u010dn\u00e9 u\u0161ko. D\u00e1 sa zo m\u0148a pi\u0165 \u010daj alebo k\u00e1va. \u010co je to?", "action_id": "c2d2e4d045a54cd7a9d84f59e957a5b9"}
+{"kind": "result", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "won", "action_id": ""}
+{"kind": "speak", "round_id": "c20163d3fe24474b80778ee499afbc73", "value": "Spr\u00e1vne! Odpove\u010f je: hrn\u010dek.", "action_id": "9f0bce04993a4045ab566045dfe78816"}
+{"final_state": "WON", "attempts": 1}

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nico-guess-object"
+version = "3.0.0"
+description = "Camera-based NICO object guessing game"
+requires-python = ">=3.11,<3.12"
+dependencies = ["numpy", "opencv-contrib-python>=4.10,<5", "onnxruntime", "ftfy", "regex", "Pillow", "pyttsx3"]
+
+[project.optional-dependencies]
+training = ["torch>=2.6", "torchvision>=0.21"]
+voice = ["faster-whisper==1.2.1", "SpeechRecognition", "PyAudio"]
+scene = ["torch>=2.6", "torchvision>=0.21", "transformers==4.57.3"]
+thriss = ["yourdfpy>=0.0.56"]
+robot = ["yourdfpy>=0.0.60", "faster-whisper==1.2.1", "SpeechRecognition", "PyAudio", "pyserial>=3.5", "piper-tts==1.8.0", "sounddevice==0.5.3", "pygrabber; sys_platform == 'win32'"]
+
+[project.scripts]
+nico-guess = "nico_game.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

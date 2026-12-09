@@ -1,0 +1,11 @@
+{
+  "approved": false,
+  "motor_config": "nico_lab_motor_config.json",
+  "limits": {},
+  "gestures": {},
+  "stop_pose": {},
+  "speed": 0.0,
+  "max_speed": 0.0,
+  "note": "Fill only with lab-verified joint limits, static poses and the lab stop procedure. No motor commands are enabled by this template."
+}
+

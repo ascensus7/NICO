@@ -1,0 +1,176 @@
+{
+  "mug": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000127.jpg",
+      "000000000332.jpg",
+      "000000000605.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "bottle": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000142.jpg",
+      "000000000283.jpg",
+      "000000000643.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "spoon": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000127.jpg",
+      "000000000196.jpg",
+      "000000000584.jpg",
+      "000000000605.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "book": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000127.jpg",
+      "000000000328.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "pen": {
+    "status": "image_checked",
+    "positive_images": [
+      "commons:pen"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "phone": {
+    "status": "image_checked",
+    "positive_images": [
+      "crop:000000000387"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "key": {
+    "status": "experimental",
+    "positive_images": [],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "ball": {
+    "status": "image_checked",
+    "positive_images": [
+      "crop:000000000368",
+      "THRISS:ball.jpg",
+      "THRISS:two-photo-composite"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "scissors": {
+    "status": "experimental",
+    "positive_images": [],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "fork": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000092.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "bowl": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000009.jpg",
+      "000000000196.jpg",
+      "000000000643.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "plate": {
+    "status": "image_checked",
+    "positive_images": [
+      "manual:000000000092.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "remote": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000443.jpg",
+      "000000000599.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "mouse": {
+    "status": "experimental",
+    "positive_images": [],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "keyboard": {
+    "status": "image_checked",
+    "positive_images": [
+      "commons:keyboard"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "laptop": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000387.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "clock": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000064.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "toothbrush": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000208.jpg",
+      "000000000562.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "apple": {
+    "status": "image_checked",
+    "positive_images": [
+      "commons:apple"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "banana": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000142.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "orange": {
+    "status": "experimental",
+    "positive_images": [],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "backpack": {
+    "status": "image_checked",
+    "positive_images": [
+      "000000000328.jpg"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "glasses": {
+    "status": "image_checked",
+    "positive_images": [
+      "commons:glasses"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  },
+  "wallet": {
+    "status": "image_checked",
+    "positive_images": [
+      "commons:wallet"
+    ],
+    "scope": "Positive image smoke, not measured reliability"
+  }
+}

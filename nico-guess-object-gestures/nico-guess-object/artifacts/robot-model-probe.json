@@ -1,0 +1,676 @@
+{
+  "scope": "Real photos; generated speech separately labeled, no physical NICO test",
+  "load_and_warmup_seconds": 4.7039999999997235,
+  "images": [
+    {
+      "image": "000000000009.jpg",
+      "seconds": 0.43800000000010186,
+      "detections": [
+        {
+          "id": "raw-0-8248",
+          "class_id": "bowl",
+          "score": 0.7784090638160706,
+          "box": [
+            0,
+            190,
+            637,
+            474
+          ]
+        },
+        {
+          "id": "raw-0-8166",
+          "class_id": "bowl",
+          "score": 0.6167917847633362,
+          "box": [
+            1,
+            8,
+            433,
+            393
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000064.jpg",
+      "seconds": 0.17199999999957072,
+      "detections": [
+        {
+          "id": "raw-1-8048",
+          "class_id": "clock",
+          "score": 0.8923254609107971,
+          "box": [
+            113,
+            44,
+            261,
+            194
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000078.jpg",
+      "seconds": 0.18699999999989814,
+      "detections": [
+        {
+          "id": "raw-2-8074",
+          "class_id": "clock",
+          "score": 0.720962405204773,
+          "box": [
+            358,
+            0,
+            576,
+            229
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000092.jpg",
+      "seconds": 0.18800000000010186,
+      "detections": [
+        {
+          "id": "raw-3-8235",
+          "class_id": "fork",
+          "score": 0.9678996801376343,
+          "box": [
+            418,
+            117,
+            588,
+            423
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000110.jpg",
+      "seconds": 0.1710000000002765,
+      "detections": [],
+      "people": 8
+    },
+    {
+      "image": "000000000127.jpg",
+      "seconds": 0.3280000000004293,
+      "detections": [
+        {
+          "id": "raw-5-7181",
+          "class_id": "book",
+          "score": 0.3914943337440491,
+          "box": [
+            257,
+            193,
+            383,
+            272
+          ]
+        },
+        {
+          "id": "raw-5-8213",
+          "class_id": "mug",
+          "score": 0.896192193031311,
+          "box": [
+            381,
+            223,
+            560,
+            347
+          ]
+        },
+        {
+          "id": "raw-5-7465",
+          "class_id": "spoon",
+          "score": 0.31707924604415894,
+          "box": [
+            346,
+            275,
+            433,
+            359
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000142.jpg",
+      "seconds": 0.3599999999996726,
+      "detections": [
+        {
+          "id": "raw-6-8311",
+          "class_id": "banana",
+          "score": 0.5435232520103455,
+          "box": [
+            79,
+            372,
+            436,
+            640
+          ]
+        },
+        {
+          "id": "raw-6-8151",
+          "class_id": "bottle",
+          "score": 0.8533980846405029,
+          "box": [
+            257,
+            85,
+            421,
+            335
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000165.jpg",
+      "seconds": 0.07800000000042928,
+      "detections": [],
+      "people": 2
+    },
+    {
+      "image": "000000000196.jpg",
+      "seconds": 1.514999999999418,
+      "detections": [
+        {
+          "id": "raw-8-7435",
+          "class_id": "spoon",
+          "score": 0.4546537697315216,
+          "box": [
+            532,
+            249,
+            607,
+            374
+          ]
+        },
+        {
+          "id": "raw-8-7195",
+          "class_id": "spoon",
+          "score": 0.4157496690750122,
+          "box": [
+            520,
+            214,
+            617,
+            255
+          ]
+        },
+        {
+          "id": "raw-8-7390",
+          "class_id": "bowl",
+          "score": 0.904278576374054,
+          "box": [
+            424,
+            236,
+            570,
+            348
+          ]
+        },
+        {
+          "id": "raw-8-8298",
+          "class_id": "bowl",
+          "score": 0.8640695810317993,
+          "box": [
+            514,
+            316,
+            640,
+            454
+          ]
+        },
+        {
+          "id": "raw-8-8313",
+          "class_id": "bowl",
+          "score": 0.857719361782074,
+          "box": [
+            362,
+            336,
+            525,
+            476
+          ]
+        },
+        {
+          "id": "raw-8-6785",
+          "class_id": "bowl",
+          "score": 0.7852775454521179,
+          "box": [
+            360,
+            49,
+            454,
+            108
+          ]
+        },
+        {
+          "id": "raw-8-8209",
+          "class_id": "bowl",
+          "score": 0.6568360328674316,
+          "box": [
+            232,
+            197,
+            404,
+            287
+          ]
+        },
+        {
+          "id": "raw-8-6819",
+          "class_id": "bowl",
+          "score": 0.6104487180709839,
+          "box": [
+            233,
+            45,
+            406,
+            121
+          ]
+        },
+        {
+          "id": "raw-8-7065",
+          "class_id": "bowl",
+          "score": 0.5819113254547119,
+          "box": [
+            330,
+            153,
+            470,
+            224
+          ]
+        },
+        {
+          "id": "raw-8-6924",
+          "class_id": "bowl",
+          "score": 0.5768059492111206,
+          "box": [
+            35,
+            110,
+            148,
+            173
+          ]
+        },
+        {
+          "id": "raw-8-7042",
+          "class_id": "bowl",
+          "score": 0.5749327540397644,
+          "box": [
+            0,
+            146,
+            73,
+            219
+          ]
+        },
+        {
+          "id": "raw-8-8307",
+          "class_id": "bowl",
+          "score": 0.46534550189971924,
+          "box": [
+            35,
+            229,
+            400,
+            479
+          ]
+        },
+        {
+          "id": "raw-8-6986",
+          "class_id": "bowl",
+          "score": 0.31457632780075073,
+          "box": [
+            339,
+            113,
+            496,
+            177
+          ]
+        },
+        {
+          "id": "raw-8-7191",
+          "class_id": "bowl",
+          "score": 0.3025878667831421,
+          "box": [
+            463,
+            186,
+            566,
+            249
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000208.jpg",
+      "seconds": 0.1570000000001528,
+      "detections": [
+        {
+          "id": "raw-9-8144",
+          "class_id": "toothbrush",
+          "score": 0.31800782680511475,
+          "box": [
+            56,
+            122,
+            218,
+            201
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000283.jpg",
+      "seconds": 0.2650000000003274,
+      "detections": [
+        {
+          "id": "raw-10-8107",
+          "class_id": "bottle",
+          "score": 0.699507474899292,
+          "box": [
+            67,
+            36,
+            150,
+            352
+          ]
+        },
+        {
+          "id": "raw-10-8226",
+          "class_id": "bottle",
+          "score": 0.3078276216983795,
+          "box": [
+            67,
+            81,
+            153,
+            621
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000328.jpg",
+      "seconds": 0.17199999999957072,
+      "detections": [],
+      "people": 3
+    },
+    {
+      "image": "000000000332.jpg",
+      "seconds": 0.40599999999994907,
+      "detections": [
+        {
+          "id": "raw-12-8074",
+          "class_id": "mug",
+          "score": 0.3783738613128662,
+          "box": [
+            393,
+            2,
+            547,
+            89
+          ]
+        },
+        {
+          "id": "raw-12-8194",
+          "class_id": "bowl",
+          "score": 0.6977370381355286,
+          "box": [
+            15,
+            39,
+            640,
+            477
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000387.jpg",
+      "seconds": 0.06300000000010186,
+      "detections": [],
+      "people": 1
+    },
+    {
+      "image": "000000000389.jpg",
+      "seconds": 0.07899999999972351,
+      "detections": [],
+      "people": 10
+    },
+    {
+      "image": "000000000443.jpg",
+      "seconds": 0.15599999999994907,
+      "detections": [
+        {
+          "id": "raw-15-8218",
+          "class_id": "remote",
+          "score": 0.9558188915252686,
+          "box": [
+            499,
+            198,
+            640,
+            349
+          ]
+        }
+      ],
+      "people": 2
+    },
+    {
+      "image": "000000000562.jpg",
+      "seconds": 0.3280000000004293,
+      "detections": [
+        {
+          "id": "raw-16-8211",
+          "class_id": "mug",
+          "score": 0.5560137629508972,
+          "box": [
+            72,
+            106,
+            378,
+            607
+          ]
+        },
+        {
+          "id": "raw-16-8110",
+          "class_id": "toothbrush",
+          "score": 0.784928560256958,
+          "box": [
+            186,
+            63,
+            271,
+            275
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000584.jpg",
+      "seconds": 0.25,
+      "detections": [
+        {
+          "id": "raw-17-8085",
+          "class_id": "spoon",
+          "score": 0.5221415162086487,
+          "box": [
+            1,
+            1,
+            326,
+            76
+          ]
+        },
+        {
+          "id": "raw-17-8188",
+          "class_id": "bowl",
+          "score": 0.6730000972747803,
+          "box": [
+            3,
+            4,
+            639,
+            421
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000599.jpg",
+      "seconds": 0.2029999999995198,
+      "detections": [
+        {
+          "id": "raw-18-7313",
+          "class_id": "remote",
+          "score": 0.8801647424697876,
+          "box": [
+            439,
+            195,
+            615,
+            285
+          ]
+        },
+        {
+          "id": "raw-18-7191",
+          "class_id": "remote",
+          "score": 0.6980897188186646,
+          "box": [
+            396,
+            167,
+            587,
+            233
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000605.jpg",
+      "seconds": 0.375,
+      "detections": [
+        {
+          "id": "raw-19-8171",
+          "class_id": "mug",
+          "score": 0.8849780559539795,
+          "box": [
+            292,
+            123,
+            516,
+            299
+          ]
+        },
+        {
+          "id": "raw-19-8115",
+          "class_id": "mug",
+          "score": 0.8384026885032654,
+          "box": [
+            410,
+            32,
+            553,
+            173
+          ]
+        },
+        {
+          "id": "raw-19-7218",
+          "class_id": "spoon",
+          "score": 0.6645670533180237,
+          "box": [
+            258,
+            164,
+            320,
+            304
+          ]
+        },
+        {
+          "id": "raw-19-8065",
+          "class_id": "bowl",
+          "score": 0.38335856795310974,
+          "box": [
+            44,
+            2,
+            235,
+            83
+          ]
+        }
+      ],
+      "people": 0
+    },
+    {
+      "image": "000000000643.jpg",
+      "seconds": 0.21900000000005093,
+      "detections": [
+        {
+          "id": "raw-20-1868",
+          "class_id": "bowl",
+          "score": 0.47142642736434937,
+          "box": [
+            154,
+            72,
+            193,
+            97
+          ]
+        },
+        {
+          "id": "raw-20-8283",
+          "class_id": "bottle",
+          "score": 0.7429196834564209,
+          "box": [
+            67,
+            256,
+            114,
+            367
+          ]
+        }
+      ],
+      "people": 0
+    }
+  ],
+  "speech": [
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "en",
+      "spoken": "Nico, let's play.",
+      "recognized": "NICO, let's play.",
+      "expected_intent": "start",
+      "actual_intent": "start",
+      "passed": true,
+      "seconds": 4.140999999999622
+    },
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "en",
+      "spoken": "Repeat please.",
+      "recognized": "repeat please.",
+      "expected_intent": "repeat",
+      "actual_intent": "repeat",
+      "passed": true,
+      "seconds": 4.890000000000327
+    },
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "en",
+      "spoken": "Stop.",
+      "recognized": "Stop.",
+      "expected_intent": "stop",
+      "actual_intent": "stop",
+      "passed": true,
+      "seconds": 3.891000000000531
+    },
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "sk",
+      "spoken": "Niko, po\u010fme hra\u0165.",
+      "recognized": "NICO. Po\u010fme hra\u0165.",
+      "expected_intent": "start",
+      "actual_intent": "start",
+      "passed": true,
+      "seconds": 3.969000000000051
+    },
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "sk",
+      "spoken": "Zopakuj pros\u00edm.",
+      "recognized": "Zopakuj pros\u00edm.",
+      "expected_intent": "repeat",
+      "actual_intent": "repeat",
+      "passed": true,
+      "seconds": 4.032000000000153
+    },
+    {
+      "source": "eSpeak synthesized command, not human microphone speech",
+      "language": "sk",
+      "spoken": "Zastav.",
+      "recognized": "Mastav.",
+      "expected_intent": "stop",
+      "actual_intent": "stop",
+      "passed": true,
+      "seconds": 4.436999999999898
+    }
+  ],
+  "median_inference_seconds": 0.2029999999995198,
+  "max_inference_seconds": 1.514999999999418,
+  "lemon_mixed_scene": [],
+  "whisper_model": "small"
+}

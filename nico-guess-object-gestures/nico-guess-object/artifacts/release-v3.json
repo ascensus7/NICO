@@ -1,0 +1,21 @@
+{
+  "version": "3.0.0",
+  "date": "2026-11-04",
+  "unit_tests": 78,
+  "unit_tests_passed": true,
+  "image_positive_classes": 20,
+  "experimental": [
+    "key",
+    "scissors",
+    "mouse",
+    "orange"
+  ],
+  "median_verified_inference_seconds": 0.2029999999995198,
+  "file_asr_command_intents_passed": 6,
+  "automatic_five_round_file_probe_passed": true,
+  "physical_nico_tested": false,
+  "linux_tested": false,
+  "autostart_installed_on_laptop": false,
+  "final_desktop_restart_performed": false,
+  "computer_use_stopped_by_user": true
+}

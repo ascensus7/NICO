@@ -1,0 +1,317 @@
+{
+  "mug": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000127.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000332.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000562.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000605.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "bottle": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000142.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000283.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000643.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "spoon": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000127.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000196.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000584.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000605.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "book": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000127.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "pen": {
+    "status": "image_checked",
+    "fast_capable": false,
+    "positive_examples": [
+      {
+        "case": "commons:pen",
+        "scope": "real Wikimedia photo; class presence only",
+        "backend": "extended"
+      }
+    ]
+  },
+  "phone": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "crop:000000000387",
+        "scope": "annotated real-photo crop with context",
+        "backend": "extended"
+      }
+    ]
+  },
+  "key": {
+    "status": "experimental",
+    "fast_capable": false,
+    "positive_examples": []
+  },
+  "ball": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "crop:000000000368",
+        "scope": "annotated real-photo crop with context",
+        "backend": "extended"
+      }
+    ]
+  },
+  "scissors": {
+    "status": "experimental",
+    "fast_capable": true,
+    "positive_examples": []
+  },
+  "fork": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000092.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "bowl": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000009.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000196.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000332.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000584.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000643.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "plate": {
+    "status": "image_checked",
+    "fast_capable": false,
+    "positive_examples": [
+      {
+        "case": "manual:000000000092.jpg",
+        "scope": "full photo; plate presence visually checked",
+        "backend": "extended"
+      }
+    ]
+  },
+  "remote": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000443.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000599.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "mouse": {
+    "status": "experimental",
+    "fast_capable": true,
+    "positive_examples": []
+  },
+  "keyboard": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "commons:keyboard",
+        "scope": "real Wikimedia photo; class presence only",
+        "backend": "extended"
+      }
+    ]
+  },
+  "laptop": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "extended:000000000387.jpg",
+        "scope": "full COCO128 image, class-presence recheck; previous box evidence separate",
+        "backend": "extended"
+      }
+    ]
+  },
+  "clock": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000064.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000078.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "toothbrush": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000208.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      },
+      {
+        "case": "000000000562.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "apple": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "commons:apple",
+        "scope": "real Wikimedia photo; class presence only",
+        "backend": "extended"
+      }
+    ]
+  },
+  "banana": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "000000000142.jpg",
+        "scope": "full COCO128 image, annotated box overlap",
+        "backend": "fast"
+      }
+    ]
+  },
+  "orange": {
+    "status": "experimental",
+    "fast_capable": true,
+    "positive_examples": []
+  },
+  "backpack": {
+    "status": "image_checked",
+    "fast_capable": true,
+    "positive_examples": [
+      {
+        "case": "extended:000000000328.jpg",
+        "scope": "full COCO128 image, class-presence recheck; previous box evidence separate",
+        "backend": "extended"
+      }
+    ]
+  },
+  "glasses": {
+    "status": "image_checked",
+    "fast_capable": false,
+    "positive_examples": [
+      {
+        "case": "commons:glasses",
+        "scope": "real Wikimedia photo; class presence only",
+        "backend": "extended"
+      }
+    ]
+  },
+  "wallet": {
+    "status": "image_checked",
+    "fast_capable": false,
+    "positive_examples": [
+      {
+        "case": "commons:wallet",
+        "scope": "real Wikimedia photo; class presence only",
+        "backend": "extended"
+      }
+    ]
+  }
+}

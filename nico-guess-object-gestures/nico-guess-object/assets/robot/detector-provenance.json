@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+  "license": "AGPL-3.0 / Ultralytics terms",
+  "format": "YOLO11 COCO ONNX, 640, opset17, no NMS",
+  "sha256": "92c488f78d63c1336b792626f0242ea7d4ab9f78fb897ac5339f4d8c19023c2b"
+}
